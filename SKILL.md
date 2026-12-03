@@ -60,7 +60,7 @@ If the MCP is not connected, say so, explain how to add `https://designdetails.i
 
 With it connected, follow [the MCP guide](references/mcp.md). Search two ways:
 
-1. **For the move.** Search for a composition, from any industry. At distinctive and extreme ambition, this search comes first. A bank can borrow from a fashion label. **Write every search yourself, from this brief:** start from what only this business has (an object, a moment, a material, a habit of its customers) and describe a layout built around it, in the words of what you would see on screen. Never send a phrase copied from this skill or from an earlier project; the same words return the same references, and every page ends up looking alike.
+1. **For the move.** Search for a composition, from any industry. At distinctive and extreme ambition, this search comes first. A bank can borrow from a fashion label. **Write every search yourself, from this brief:** start from what only this business has (an object, a moment, a material, a habit of its customers) and describe a layout built around it, in the words of what you would see on screen. Reuse wording when it accurately describes the current job; vary it when results are unsuitable.
 2. **For the job.** Use `create_page_recipe` with the brief and `slots` to cover sections that need a structural fit (pricing, booking, team).
 
 **Spread the net.** Ask for 20 results per search (`limit: 20`) and look past the top three before choosing. Prefer diverse sources when equally suitable; reuse a website when its evidence offers better structural fit. A few loud heroes match many searches; use one only if it fits this brief better than everything else you saw, and say what else you considered.
@@ -79,7 +79,7 @@ Search again only to fill a named gap. Search until enough suitable evidence exi
 
 ## Step 3 — Two directions, then stop
 
-**Drop the first idea.** Before searching or sketching an opening, write five hero ideas, one line each, with different main objects and at least three different shapes. Then name the one most designers given this brief would think of first (usually the headline's wording, or the product's most obvious object, acted out) and cross it out, along with any that repeats the look log. Both directions come from what is left, with different shapes and different main objects. A quiet or plain idea is allowed to win.
+**Drop the first idea.** Before searching or sketching an opening, write five hero ideas, one line each, with different main objects and at least three different shapes. Then name the one most designers given this brief would think of first (usually the headline's wording, or the product's most obvious object, acted out) and challenge it against the brief and alternatives; reject it only if a stronger idea exists. Treat look-log repetition as diagnostic. Both directions come from what is left, with different shapes and different main objects. A quiet or plain idea is allowed to win.
 
 **The object carries a fact.** The main object must show something true and specific about this business, taken from the fact sheet, so that removing it would remove information; a visitor must read that fact right without a key. Fit the mood to the visitor: an idea that makes a serious task look like a toy is crossed out unless the brief or flavour asks for play.
 
@@ -100,7 +100,7 @@ For each direction, write a short plan first: the references (IDs and links), it
 Then two checks:
 
 - **The blind read:** render both studies at 1440 and 390 and run the opening read in [blind read](references/blind-read.md). Its answers decide; you do not.
-- **The sameness check:** put the two studies side by side, then run `node scripts/look-log.mjs check design-details-looks.json <look file>` for each (the script's first lines show the file's fields). If the two share a shape, or the script reports a repeat the brand or designer did not ask for, change it. The script matches words; also ask whether the opening would look like a logged one to someone who saw both.
+- **The sameness check:** put the two studies side by side, then run `node scripts/look-log.mjs check design-details-looks.json <look file>` for each (the script's first lines show the file's fields). If the two share a shape, make the alternatives meaningfully distinct. If the script reports a repeat, assess whether it is justified by the brief before changing it. The script matches words; also ask whether the opening would look like a logged one to someone who saw both.
 
 Make a quick visual study of each direction's opening screen and show it **beside its reference images**, with the move named. Offer: A, B or **neither**.
 
@@ -128,7 +128,7 @@ Then check the plan:
 
 - **Nothing careless.** Familiar layouts, tables, forms, cards, stats and logo strips are valid when they serve the content and page rhythm. Reject weak hierarchy, generic decoration and poor execution, not simplicity itself. Plan the lower half before building the opening.
 - **Keep the content.** Shortening words is right; dropping a supplied record, list or set of figures because it is hard to compose is not. Draw it.
-- **Rhythm.** No two neighbours share a shape. A quiet section follows a rich one.
+- **Rhythm.** Avoid monotonous or competing neighbours; repeat shapes when they support comprehension. A quiet section generally follows a rich one.
 - **Motion ceiling.** At most three sections hold the scroll.
 - **Real product first.** Where the business has a product, its real screens and real data are the strongest imagery; photos are secondary. If there is a working app (a URL or a folder), run it and screenshot the real screens.
 - **No screens? Build polished samples, not sketches.** When nothing real exists (and the designer chose or did not answer), build sample screens in HTML at shipped-product quality: real type sizes, realistic data and names, the page's surfaces, quiet depth (a soft shadow or a paper edge), on the page's own ground or as one object, with no browser frame. Label them with the one word "Sample"; no other notices ("fictional", "not connected") unless the brief asks. Never draw the product's *screens* as wireframes or annotated diagrams: they read as unfinished. (Drawing the facts is different, and wanted.)
