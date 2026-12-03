@@ -2,7 +2,7 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.11.0"
+  version: "1.11.1"
 ---
 
 # Design Details
@@ -51,6 +51,8 @@ Before going on, copy the supplied facts into a **fact sheet**, one per line, wo
 Show the flavour menu in the same message as the questions. If something else is skipped, state the assumption in one line and continue. Do not start step 3 without a flavour. Never invent facts, numbers, customers, testimonials, awards or contact details.
 
 ## Step 2 — Establish direction and retrieve compatible references
+
+Read [imagery and media](references/imagery.md) before choosing visual material. Record an asset plan as part of the page direction.
 
 After the flavour is confirmed, record a page direction: audience, visitor objective, central concept, typography roles, palette, grid, spacing, surfaces, imagery treatment, density and intended rhythm. Preserve existing brand constraints. Plan the communication sequence and identify provisional signature and supporting moments before section retrieval. Keep this direction as shared context for every search and revise it only deliberately.
 
@@ -137,7 +139,7 @@ If the designer marks a section "basic" or "bad", redesign only that section: of
 
 ## Step 5 — Build
 
-Build the chosen direction in the project's stack. Read [craft](references/craft.md) and [AI tells](references/tells.md) before building, [motion](references/motion.md) when the page moves.
+Build the chosen direction in the project's stack. Read [craft](references/craft.md), [imagery and media](references/imagery.md) and [AI tells](references/tells.md) before building, [motion](references/motion.md) when the page moves.
 
 - Build the hero first, render it, and put it beside its reference. Check the composition study point by point: headline position, line count, image share, empty space. The boldest move must survive. If it has softened into a familiar layout, rebuild it. If the copy is too long for the placement, shorten the supporting copy. A **supplied headline** is never reworded or cut, whatever its length: change the placement, the size or the layout instead, or ask the designer. Keep the supplied main example too (its time, names and result), or ask; do not swap it for one that suits the picture.
 - **Ambition survives accessibility.** When a bold move creates a problem (text on a busy photo, very large type, tight cropping), solve it with technique: a scrim, a calmer crop, larger or heavier type, a solid band behind the text. Every word over a picture sits on a calm area, a scrim or a band; the checker measures it. Do not retreat to the standard layout.
@@ -160,7 +162,7 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 
 1. Render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
 2. Run the page checker from this skill's folder: `node scripts/check-page.mjs <page file or URL> --kind <type|image|product|object|structure|quiet> --headline "<the supplied headline>"` (leave `--headline` out when none was supplied; add `--squint <folder>` for the blurred screens). Fix every **fail** and every **warn** you can; a warn stays only when fixing it would break the idea, with that reason. It checks what a script can see (labels above headings, accent words, the type and text budgets, the supplied headline, uneven spacing, flat type, strong bands, heading edges, page word count, contrast (over pictures too), overflow, side-by-side filled buttons, script errors); it does not judge design.
-3. **Fact check.** Go down the fact sheet line by line against the rendered page, at both widths: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Note every photo's licence and the page's weight.
+3. **Fact check.** Go down the fact sheet line by line against the rendered page, at both widths: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Apply the media validation checklist in [imagery and media](references/imagery.md); record asset provenance and page weight.
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.
    Go through the [review](references/review.md): the boldest move, layout, craft and tells.
 5. **Designer rounds.** Run the [designer review](references/designer-review.md), ideally by a fresh helper with no memory of the build: a verdict for every section (approved, half done, weak, basic), one problem and one move for each section that is not approved, then the whole page (neighbours, rhythm, tells, small text, overlaps). Fix, re-render, review again. Protect approved sections. At most three rounds. After the last fix, a fresh helper looks at the changed screens and the fact sheet once more; if none can, say "last fixes not independently reviewed".
