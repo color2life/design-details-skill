@@ -38,7 +38,7 @@ Search two ways:
 - **For the move:** describe the composition you want to find, from any industry, in your own words, built from what this business has. This is how to find the library's most striking sections.
 - **For the job:** describe the section's role and this business's content.
 
-Never reuse a query from this guide or an earlier project: the same words return the same results. Set `limit: 20` (the default is 6), look past the top three, and use each website at most once per page. Send several differently worded searches for the same idea; different words reach different parts of the library.
+Write queries from the section job and confirmed page direction. Reuse a query or source when appropriate; diversity is a tie-breaker, not a quota. Inspect enough candidates to establish fit; use up to `limit: 20` and vary wording when evidence is weak. Evaluate communication fit, content capacity, visual compatibility, neighbouring rhythm and adaptation cost before novelty.
 
 Each result is a short card (name, site, layout, builder's note, image); add `detail: "full"` for scores and match reasons when you need them.
 

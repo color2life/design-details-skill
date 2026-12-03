@@ -32,7 +32,7 @@ Two things of the same size, weight or colour strength means no focus: choose on
 
 ## Sketch three, keep one
 
-For the signature, each supporting moment and the longest section, write three grey-box layouts before styling: which columns each thing takes, where it starts, how tall, and **what is left empty**. They must differ in arrangement (where the eye enters, which side is empty, what overlaps or crops), not only in mirror image. Keep the one with the clearest first read that a template would not produce. One line on why it won. Include one that lets the object be much smaller than you would expect, and one much larger.
+For the signature, each supporting moment and the longest section, write three grey-box layouts before styling: which columns each thing takes, where it starts, how tall, and **what is left empty**. They must differ in arrangement (where the eye enters, which side is empty, what overlaps or crops), not only in mirror image. Keep the one with the clearest first read and best fit with the page direction; use originality to distinguish equally suitable options. One line on why it won. Include one that lets the object be much smaller than you would expect, and one much larger.
 
 
 ## Make the content the picture

@@ -21,7 +21,7 @@ A lost core relationship is a real failure, not a style difference. Fix it or sa
 Then the whole page:
 
 - **The boldest move:** name the move each direction was built on. Is it intact in the render, or did it soften into a familiar layout? A softened move is a lost core relationship.
-- **Section by section:** does each section have its own layout idea, or is it the basic version (heading over equal cards, photo beside text, heading and button, row of numbers)? Do neighbours differ in shape, with quiet after rich? At most three sections hold the scroll?
+- **Section by section:** does each section have its own layout idea, or does its execution lack intentional hierarchy and content fit? Familiar patterns are acceptable when appropriate. Do neighbours differ in shape, with quiet after rich? At most three sections hold the scroll?
 - **Blind read:** its gates are answered ([blind read](blind-read.md)).
 - **Layout:** squint frames, measures and removals from [layout](layout.md): one focus on every screen, held spacing, shared edges.
 - Does it read as one design language, or as pieces from different websites?
