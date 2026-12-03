@@ -15,8 +15,8 @@ Give each section one of four verdicts:
 
 - **Approved:** it does its job in the page's own language and nothing important is wrong. For the signature and supporting moments, the move is carried through; for the others, the content itself is what you see, and its type and spacing are good. Leave it alone.
 - **Half done:** the idea is right, but it is not carried through (the photo is a small box when the idea needs it full-bleed; the giant word is not giant enough).
-- **Weak:** it has an idea, but the wrong one for this page, or a repeat of a neighbour or of another site's section.
-- **Basic:** it is the default version (heading over equal cards, photo beside text, heading and button, row of numbers, ruled list).
+- **Weak:** it has an idea, but the wrong one for this page, or an unjustified repetition that harms the page rhythm.
+- **Basic:** the execution lacks intentional hierarchy, alignment, spacing or content fit. Familiar patterns are not failures by themselves; judge them in the page context.
 
 ## 3. One problem, one move
 
