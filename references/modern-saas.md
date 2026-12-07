@@ -1,0 +1,25 @@
+# Modern SaaS
+
+Use this built-in art direction for a software marketing page. Start with the buyer’s work. Pick one decision they have to make, the product record they use and the change they should see. Write that sentence in the design notes before choosing a colour or a hero layout. Derive it from the new brief on every run.
+
+## Art-direct the opening
+
+Choose a lead that fits the work. Carry the same example into a later section where a different person acts or a new result becomes visible.
+
+| If the buyer needs to see… | Compose the opening around… | Follow through below the fold |
+|---|---|---|
+| A handoff between people | A photograph of the actual handoff beside a tightly cropped product record. Keep the face, hands or object clear of the interface. | Follow the recipient into their own task view. Use the second photograph to show the next moment in the story. |
+| A decision inside software | A readable workspace containing a named item, the choice facing its owner and the result of that choice. Give the result the most space. | Show what triggered the work and where the approved change goes. Use a different product view for each. |
+| An outcome someone must check | A finished deliverable beside the source or previous state. Align the changed detail so a reader can compare it at a glance. | Trace the result back to its review or handoff. Keep names, status and counts consistent. |
+
+**Composition and type.** Set the headline in a plain sans. Break it at a phrase boundary. Give the product record enough width to read its key action at normal zoom. Use the main action colour on the commercial CTA and use quieter controls inside the sample. Start from a light ground, dark ink and one accent. Follow the brand when it specifies a palette or typeface.
+
+**Imagery and rhythm.** Use people or objects when they explain a human action. Use the actual document, diff or screen when the work happens there. Alternate dense product evidence with short, quiet explanations. Give pricing room to show the amount, unit and inclusions together. Follow the selected page recipe for section coverage. In Clean SaaS, vary the contents and composition of its large hero picture within the centred opening.
+
+**Two applications.** For Harbour, place the laptop handoff beside the matching IT task, then show the outstanding work in the new hire’s view. A second Harbour page could start with the manager deciding which task needs attention before the start date and follow that task to its owner. For Pageloop, pair a release change with the sentence it made stale, then show an editor reviewing the replacement. These are examples of choosing evidence. Use the current brief for every name, claim, price and status.
+
+## When more than one design is requested
+
+Keep the brief, art direction, commercial action and required page coverage consistent. For each design, name the lead subject, the first visible action and the later section that completes its story. Change the composition as well as the viewpoint. In grayscale, a reviewer should still be able to tell the designs apart and say what each one teaches the buyer. If both open on the same mockup and repeat the same feature rows with swapped colours or crops, revise one of the storylines.
+
+The bundled direction and the sample patterns are sufficient for a standalone run. Use supplied or clearly labelled illustrative product material. When MCP is in use, inspect compatible examples to refine proportions, crops or product density. Record those observations separately from choices made from the brief.
