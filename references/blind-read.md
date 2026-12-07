@@ -6,6 +6,8 @@ Self-graded checks fail: the maker sees the idea, not the page. Twice in the pro
 
 **What they get:** only the images. No brief, name, idea, file names or hints.
 
+**Clean SaaS override.** Show the single built opening at each requested width. Ask the reader what the software does, who uses it, what the sample shows and what they would click. Record any trust or comprehension problem. The fact, readability and task-clarity gates apply; a neutral answer about recommending the design does not fail this mode. Use the full-page read for the remainder.
+
 **Opening read** (step 3, each study at each requested width; again on the built first screen). Ask, word for word:
 
 1. Write every number, date, name and status you read, as you read it.
