@@ -218,6 +218,12 @@ function audit(opts) {
     else if (n > 6) add("warn", "hero headline over six words", `${n} words (fine for image-, product-, structure-led or quiet directions): "${short(text(h1))}"`);
   }
 
+  // Clean SaaS permits a neutral second line of the hero as a single unit.
+  const cleanLine = h1?.lastElementChild;
+  const markedLine = cleanLine?.matches("[data-clean-saas-line]") && words(text(cleanLine)) >= 2;
+  const channels = markedLine && getComputedStyle(cleanLine).color.match(/^rgb\((\d+),\s*(\d+),\s*(\d+)\)$/);
+  const neutralLine = channels && Math.max(...channels.slice(1)) - Math.min(...channels.slice(1)) <= 24;
+
   // Labels above headings and accent words inside headings.
   for (const h of document.querySelectorAll("h1, h2, h3")) {
     if (!visible(h)) continue;
@@ -235,7 +241,7 @@ function audit(opts) {
       if (!visible(child) || !text(child) || text(child) === text(h)) continue;
       const cs = getComputedStyle(child);
       if (cs.fontStyle !== hs.fontStyle) add("fail", "italic accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
-      else if (cs.color !== hs.color) add("fail", "coloured accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
+      else if (cs.color !== hs.color && !(h === h1 && child === cleanLine && neutralLine)) add("fail", "coloured accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
     }
   }
 
@@ -257,6 +263,7 @@ function audit(opts) {
     return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
   };
   const overMedia = [];
+  const cleanLineWithContrast = markedLine ? cleanLine : null;
   const isLarge = s => px(s.fontSize) >= 24 || (px(s.fontSize) >= 18.66 && Number(s.fontWeight) >= 700);
   // Where the words themselves are, in page coordinates, and their colour: measured against the pixels behind them.
   const spot = el => {
@@ -268,7 +275,7 @@ function audit(opts) {
       range.selectNodeContents(n);
       for (const q of range.getClientRects()) if (q.width > 2 && q.height > 2) rects.push([q.left + scrollX, q.top + scrollY, q.width, q.height]);
     }
-    overMedia.push({ text: short(text(el)), fg: rgba(s.webkitTextFillColor || s.color), need: isLarge(s) ? 3 : 4.5, rects });
+    overMedia.push({ text: short(text(el)), fg: rgba(s.webkitTextFillColor || s.color), need: isLarge(s) && el !== cleanLineWithContrast ? 3 : 4.5, rects });
   };
   const low = [];
   // Pictures, films and painted layers anywhere on the page, in page coordinates.
@@ -295,7 +302,7 @@ function audit(opts) {
     if (!bg) { spot(el); continue; }
     const [l1, l2] = [lum(fg), lum(bg)].sort((a, b) => b - a);
     const ratio = (l1 + 0.05) / (l2 + 0.05);
-    if (ratio < (isLarge(s) ? 3 : 4.5)) low.push(`${ratio.toFixed(1)}:1 "${short(text(el))}"`);
+    if (ratio < (isLarge(s) && el !== cleanLineWithContrast ? 3 : 4.5)) low.push(`${ratio.toFixed(1)}:1 "${short(text(el))}"`);
   }
   if (low.length) add("fail", "low contrast text", `${low.length} elements, e.g. ${low.slice(0, 4).join("; ")}`);
 
