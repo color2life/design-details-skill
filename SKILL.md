@@ -2,10 +2,12 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.13.0"
+  version: "1.14.0"
 ---
 
 # Design Details
+
+**Choose the route from the brief.** For a SaaS marketing page with safe ambition or an explicit Clean SaaS request, follow [Clean SaaS](references/clean-saas.md) and [sample product moments](references/sample-screens.md). Its one-direction recipe replaces the flavour selection, ideation and section-planning rules below. Return to steps 5 and 6 for implementation and review, using the mode’s acceptance criteria. For distinctive and extreme ambitions, continue below.
 
 The goal is a page good enough to be featured in a design gallery, not a clean template. Three things get there together:
 
