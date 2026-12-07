@@ -2,7 +2,7 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.11.1"
+  version: "1.13.0"
 ---
 
 # Design Details
@@ -14,6 +14,14 @@ The goal is a page good enough to be featured in a design gallery, not a clean t
 3. **The designer.** They set the ambition, choose the direction and approve the result. Stop and wait for them: after the directions, after the page, and whenever they mark a section "basic".
 
 A clean, correct, forgettable page is a failure, not a safe result. So is a page where everything is loud. The target is **one bold idea on a calm page**: the idea is remembered because nothing around it competes. [Layout and spacing](references/layout.md) is how; read it before step 3.
+
+## Polish first, then the idea
+
+Write one sentence naming the visitor, their job, and the result the offer makes possible. Use that sentence to judge both directions. The flavour shapes the typography, surface, imagery and motion. The visitor’s job supplies the concept.
+
+- **First screen.** A cold reader should be able to name the offer, who uses it, and what they can do next. For software, show a recognizable piece of the workflow or give a nearby, clearly named route into a working example. Give the primary commercial action its intended prominence.
+- **Product proof.** Choose one representative action and show its resulting state or output where it matters. For example, when IT marks a laptop ready, the new hire’s first-day plan updates. Make both views use the same state. A static before-and-after can tell the story when interaction adds little. For a service or physical product, use its deliverable, process or material instead.
+- **Art direction.** Use original, licensed or intentionally generated photography when a real-world object, place or handoff carries the story. Use product UI for work done on screen. Familiar controls earn their place by helping the visitor act. Apply depth, borders and motion where they clarify grouping or change.
 
 ## Decision hierarchy
 
@@ -41,12 +49,12 @@ Read the **look log**, `design-details-looks.json` in the project root, if there
 Ask once, in one message, at most five questions, each with a suggested answer so the designer can reply "go ahead":
 
 - **Who and what:** audience, offer, the one action a visitor should take.
-- **Material:** what is real (photos, product, logo, copy), what can use free-licensed stand-ins, and what does not exist yet. If the business has a product but no screens were supplied, ask how to show it: real screens (send them or a working link), polished sample screens built for the page (suggested), or photos. Never offer sketches.
-- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer says "you choose", the script draws it, not you.
+- **Material:** what is real (photos, product, logo, copy), what can use licensed or generated stand-ins, and what does not exist yet. If the business has a product but no screens were supplied, ask how to show it: real screens (send them or a working link), polished sample screens built for the page (suggested), or photos. Never offer sketches.
+- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP in reference-backed runs, or a concrete composition in skill-only runs, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer says "you choose", the script draws it, not you.
 - **Ambition:** *safe* (familiar, quiet), *distinctive* (one memorable move per screen; the default) or *extreme* (gallery-level: compositions a typical site would never try, of any kind above).
-- **Scope:** which sections, and whether to see directions first (default: yes).
+- **Scope:** target devices, which sections, and whether to see directions first (default: yes).
 
-Before going on, copy the supplied facts into a **fact sheet**, one per line, word for word: the headline, names, prices, dates, times, quantities, states (in or out, open or closed, done or failed), the main example and who did what in it. Every later step is checked against it.
+Before going on, copy the supplied facts into a **fact sheet**, one per line, word for word: the headline, names, prices, dates, times, quantities, states (in or out, open or closed, done or failed), the main example and who did what in it. Every later step is checked against it. Record permitted illustrative names, states and events separately as sample data. Keep those consistent across the page.
 
 Show the flavour menu in the same message as the questions. If something else is skipped, state the assumption in one line and continue. Do not start step 3 without a flavour. Never invent facts, numbers, customers, testimonials, awards or contact details.
 
@@ -54,13 +62,15 @@ Show the flavour menu in the same message as the questions. If something else is
 
 Read [imagery and media](references/imagery.md) before choosing visual material. Record an asset plan as part of the page direction.
 
+Use the requested device scope for studies, implementation, checks and delivery. Default to desktop and phone when unspecified.
+
 After the flavour is confirmed, record a page direction: audience, visitor objective, central concept, typography roles, palette, grid, spacing, surfaces, imagery treatment, density and intended rhythm. Preserve existing brand constraints. Plan the communication sequence and identify provisional signature and supporting moments before section retrieval. Keep this direction as shared context for every search and revise it only deliberately.
 
 For each candidate, inspect its image and assess its communication fit, content capacity, compatibility with the page direction, adjacent section rhythm and adaptation cost. Reject candidates that require a competing visual language or distort the content. Rank novelty only among suitable candidates. Use the existing MCP query fields to express the section job and relevant direction attributes; do not invent new API parameters.
 
-If the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp`, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
+When the designer requests a skill-only run, proceed with original studies and identify them as such. Otherwise, if the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp`, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
 
-With it connected, follow [the MCP guide](references/mcp.md). Search two ways:
+For a skill-only run, skip all reference retrieval, identifiers, comparisons and attribution steps throughout this workflow. Keep the design studies, shared direction and rendered checks. For a reference-backed run, follow [the MCP guide](references/mcp.md). Search two ways:
 
 1. **For the move.** Search for a composition, from any industry. At distinctive and extreme ambition, this search comes first. A bank can borrow from a fashion label. **Write every search yourself, from this brief:** start from what only this business has (an object, a moment, a material, a habit of its customers) and describe a layout built around it, in the words of what you would see on screen. Reuse wording when it accurately describes the current job; vary it when results are unsuitable.
 2. **For the job.** Use `create_page_recipe` with the brief and `slots` to cover sections that need a structural fit (pricing, booking, team).
@@ -81,15 +91,15 @@ Search again only to fill a named gap. Search until enough suitable evidence exi
 
 ## Step 3 — Two directions, then stop
 
-**Drop the first idea.** Before searching or sketching an opening, write five hero ideas, one line each, with different main objects and at least three different shapes. Then name the one most designers given this brief would think of first (usually the headline's wording, or the product's most obvious object, acted out) and challenge it against the brief and alternatives; reject it only if a stronger idea exists. Treat look-log repetition as diagnostic. Both directions come from what is left, with different shapes and different main objects. A quiet or plain idea is allowed to win.
+**Test the first idea, do not drop it.** Before searching or sketching an opening, write five hero ideas, one line each, with different main objects and at least three different shapes. Name the one most designers given this brief would think of first (usually the product shown large, or the headline's wording acted out). It stays in the running: it often wins, because buyers read it at once. Keep it when it passes the five-second test best, and make it distinctive by execution and one memorable detail, not by swapping it for a concept. Treat look-log repetition as diagnostic. The two directions have different shapes and different main objects. A quiet or plain idea is allowed to win.
 
 **The object carries a fact.** The main object must show something true and specific about this business, taken from the fact sheet, so that removing it would remove information; a visitor must read that fact right without a key. Fit the mood to the visitor: an idea that makes a serious task look like a toy is crossed out unless the brief or flavour asks for play.
 
-**The opening is not a box of small things.** Without real product screens, it is never a card, panel, framed chart, form or sample screen, with or without its border, however nicely set; crossing out one panel and keeping another does not count. A list on the page's own ground is allowed only when one entry is the picture: at least three times the others' height, its figures at headline size (log its shape as `enlarged-row`). Draw the record itself at the scale of the screen; samples start in section two. Drawing is not inventing: depicting a supplied fact (24 ewes, a 30-second wait) in any material is allowed, as long as it adds no claim. Among the five ideas, at least one has no flat colour ground, one lets something run off the edge, and one is not "headline top-left, object beside it".
+**Choose what leads the opening.** For software, consider a real product view, an illustrative HTML sample marked `data-sample` and labelled “Sample”, or a contextual image paired with a visible route into the workflow. Select the one that explains the offer fastest while carrying the chosen look. If the photograph could sell the physical prop itself, bring the software action closer and name it in the copy. Keep illustrative scenes and sample data distinct from evidence of real customers or capabilities.
 
 **The mark.** If the object has a unit that can be counted, stretched or placed (a print for one ewe, a bead for one second), or a part that can act again (the toy, stood up), it is the page's drawing language: it returns two or three times lower down with **new facts**, smaller, where a section truly has that fact to show. It informs or it stays out; bullets and rows of little icons are decoration.
 
-Make two directions that **differ in kind**: two different kinds of bold from the list above. **At most one may be type-led.** Both use the **chosen flavour**; they differ in layout and in their one signature move. At distinctive or extreme ambition, **each direction is built around one reference's boldest move**, kept intact. Name that move in one line.
+Make two directions that **differ in kind**: two different kinds of bold from the list above. **At most one may be type-led.** Both use the **chosen flavour**; they differ in layout and in their one signature move. In reference-backed runs at distinctive or extreme ambition, build each direction around an inspected reference’s most useful move. In skill-only runs, study an original composition against the same communication job. Name that move in one line.
 
 Each direction has **measures**, a **look** and a **layout**:
 
@@ -101,7 +111,7 @@ For each direction, write a short plan first: the references (IDs and links), it
 
 Then two checks:
 
-- **The blind read:** render both studies at 1440 and 390 and run the opening read in [blind read](references/blind-read.md). Its answers decide; you do not.
+- **The blind read:** render both studies at the requested widths and run the opening read in [blind read](references/blind-read.md). Its answers decide; you do not.
 - **The sameness check:** put the two studies side by side, then run `node scripts/look-log.mjs check design-details-looks.json <look file>` for each (the script's first lines show the file's fields). If the two share a shape, make the alternatives meaningfully distinct. If the script reports a repeat, assess whether it is justified by the brief before changing it. The script matches words; also ask whether the opening would look like a logged one to someone who saw both.
 
 Make a quick visual study of each direction's opening screen and show it **beside its reference images**, with the move named. Offer: A, B or **neither**.
@@ -144,13 +154,13 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 - Build the hero first, render it, and put it beside its reference. Check the composition study point by point: headline position, line count, image share, empty space. The boldest move must survive. If it has softened into a familiar layout, rebuild it. If the copy is too long for the placement, shorten the supporting copy. A **supplied headline** is never reworded or cut, whatever its length: change the placement, the size or the layout instead, or ask the designer. Keep the supplied main example too (its time, names and result), or ask; do not swap it for one that suits the picture.
 - **Ambition survives accessibility.** When a bold move creates a problem (text on a busy photo, very large type, tight cropping), solve it with technique: a scrim, a calmer crop, larger or heavier type, a solid band behind the text. Every word over a picture sits on a calm area, a scrim or a band; the checker measures it. Do not retreat to the standard layout.
 - **What the brief puts on the first screen stays there** (a price, an allowance, the action and its field).
-- **Whole facts (hard).** A number, amount or time that carries a fact stays on one line at both widths and is never printed over another figure. Names and code may wrap at a natural break. Plan the phone's size first. Code is monospaced, so every character reads true; that face does not count as a family.
+- **Whole facts (hard).** A number, amount or time that carries a fact stays on one line at each requested width and is never printed over another figure. Names and code may wrap at a natural break. Plan the phone's size first. Code is monospaced, so every character reads true; that face does not count as a family.
 - One design language across the page: the same fonts, sizes, spacing, surfaces. Each section borrows transferable composition principles, not the source identity. Adapt or reject layouts that conflict with the page direction. Use real, licensed or intentionally generated imagery where available; do not improvise complex decorative SVG artwork as a substitute for missing photography.
 - **Text budget (hard), set by the direction's kind:**
   - *Type-led or object-led:* one headline of at most six words, one line of at most twelve words, one button.
   - *Image-, product-, structure-led or quiet:* one headline of at most ten words, at most two short sentences (about thirty words), one filled button and at most one text link.
   - *Headline limits apply to headlines you write.* A supplied headline stays as it is.
-  - *First screen:* at most 60 visible words, counting everything but the menu: labels, captions and words inside the picture. Put the full list lower down, and mark sample screens there `data-sample`.
+  - *First screen:* at most 60 visible words, counting everything but the menu: labels, captions and words inside the picture; words inside a `data-sample` screen are counted apart (aim for 90 at most). Mark every sample screen `data-sample`.
   - *Always:* no tagline or label above the headline, no second statement. Section headings at most six words; When in doubt, cut words, not facts.
   - *Whole page:* about 450 visible words (nav, footer and legal lines not counted). Shorten sentences first; never drop a supplied record, list or set of figures to reach it. One quote per section. List every cut for the designer.
 - **Type floor (hard):** body text at least 17px in near-black (or near-white on dark), at a normal weight. Small grey text is for captions only. Headings have real weight; avoid light and thin weights for anything a visitor must read.
@@ -160,13 +170,13 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 
 ## Step 6 — Check, then show
 
-1. Render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
-2. Run the page checker from this skill's folder: `node scripts/check-page.mjs <page file or URL> --kind <type|image|product|object|structure|quiet> --headline "<the supplied headline>"` (leave `--headline` out when none was supplied; add `--squint <folder>` for the blurred screens). Fix every **fail** and every **warn** you can; a warn stays only when fixing it would break the idea, with that reason. It checks what a script can see (labels above headings, accent words, the type and text budgets, the supplied headline, uneven spacing, flat type, strong bands, heading edges, page word count, contrast (over pictures too), overflow, side-by-side filled buttons, script errors); it does not judge design.
-3. **Fact check.** Go down the fact sheet line by line against the rendered page, at both widths: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Apply the media validation checklist in [imagery and media](references/imagery.md); record asset provenance and page weight.
+1. Render at the requested widths (default 1440 and 390). Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
+2. Run the page checker from this skill's folder: `node scripts/check-page.mjs <page file or URL> --kind <type|image|product|object|structure|quiet> --headline "<the supplied headline>"` (leave `--headline` out when none was supplied; add `--squint <folder>` for the blurred screens). For a single-device brief pass `--device desktop` or `--device phone`. Fix every **fail** and every **warn** you can; a warn stays only when fixing it would break the idea, with that reason. It checks what a script can see (labels above headings, accent words, the type and text budgets, the supplied headline, uneven spacing, flat type, strong bands, heading edges, page word count, contrast (over pictures too), overflow, side-by-side filled buttons, script errors); it does not judge design.
+3. **Fact check.** Go down the fact sheet line by line against the rendered page, at each requested width: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Apply the media validation checklist in [imagery and media](references/imagery.md); record asset provenance and page weight.
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.
    Go through the [review](references/review.md): the boldest move, layout, craft and tells.
 5. **Designer rounds.** Run the [designer review](references/designer-review.md), ideally by a fresh helper with no memory of the build: a verdict for every section (approved, half done, weak, basic), one problem and one move for each section that is not approved, then the whole page (neighbours, rhythm, tells, small text, overlaps). Fix, re-render, review again. Protect approved sections. At most three rounds. After the last fix, a fresh helper looks at the changed screens and the fact sheet once more; if none can, say "last fixes not independently reviewed".
-6. Finish with one verdict: **ship**, **fix** or **rebuild**.
+6. If rendering is blocked, report which source or interaction checks ran and which visual checks remain. Defer the ship verdict until the requested render has been inspected. After inspection, finish with one verdict: **ship**, **fix** or **rebuild**.
 
 Show the designer the screenshots beside the references, and the round records with before and after frames: the move each section kept and from where, what was checked and not checked, and the placeholders. **Stop and wait for their approval.** Their "no" is a real answer.
 
