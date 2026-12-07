@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Design Details page checker: what a script can see on a rendered page.
-// Usage: node scripts/check-page.mjs <page.html | URL> [--kind type|image|product|object|structure|quiet] [--headline "supplied headline"] [--squint folder]
+// Usage: node scripts/check-page.mjs <page.html | URL> [--kind type|image|product|object|structure|quiet] [--headline "supplied headline"] [--squint folder] [--device desktop|phone|both]
 // --squint saves each desktop and phone screen blurred and grey, to judge what stands out.
 // --headline fails when the page's h1 differs; --kind warns on poster type where the kind is not type-led.
 // Mark a sample product screen's outer element data-sample: its words are counted apart.
@@ -17,7 +17,7 @@ const opts = {};
 let target;
 let bad = false;
 for (let i = 0; i < args.length; i++) {
-  if (["--kind", "--headline", "--squint"].includes(args[i])) {
+  if (["--kind", "--headline", "--squint", "--device"].includes(args[i])) {
     const v = args[i + 1];
     if (!v || v.startsWith("--")) bad = true;
     opts[args[i++].slice(2)] = v;
@@ -25,8 +25,9 @@ for (let i = 0; i < args.length; i++) {
   else target = args[i];
 }
 if (opts.kind && !KINDS.includes(opts.kind)) bad = true;
+if (opts.device && !["desktop", "phone", "both"].includes(opts.device)) bad = true;
 if (!target || bad) {
-  console.error("Usage: node scripts/check-page.mjs <page.html | URL> [--kind " + KINDS.join("|") + "] [--headline \"supplied headline\"] [--squint folder]");
+  console.error("Usage: node scripts/check-page.mjs <page.html | URL> [--kind " + KINDS.join("|") + "] [--headline \"supplied headline\"] [--squint folder] [--device desktop|phone|both]");
   process.exit(2);
 }
 const url = /^https?:\/\//.test(target) ? target : pathToFileURL(path.resolve(target)).href;
@@ -89,7 +90,7 @@ function audit(opts) {
     const band = Math.floor((el.getBoundingClientRect().top + scrollY) / innerHeight);
     if (inMenu(el) || (band > 0 && el.closest("[aria-hidden='true']"))) continue;
     const t = tally.get(band) || { page: 0, sample: 0 };
-    t[band > 0 && el.closest("[data-sample]") ? "sample" : "page"] += ownWords(el);
+    t[el.closest("[data-sample]") ? "sample" : "page"] += ownWords(el);
     tally.set(band, t);
   }
   for (const [band, t] of [...tally].sort((a, b) => a[0] - b[0])) {
@@ -97,8 +98,19 @@ function audit(opts) {
     if (band === 0 && t.page > 80) add("fail", "crowded first screen", `${t.page} words, menu not counted (at most 60)`);
     else if (band === 0 && t.page > 60) add("warn", "crowded first screen", `${t.page} words, menu not counted (at most 60)`);
     else if (band > 0 && t.page > 80) add("warn", "busy screen", `${t.page} words on ${where} (aim for about 60)`);
-    if (band > 0 && t.sample > 90) add("warn", "busy sample screen", `${t.sample} words in the sample on ${where} (aim for 90)`);
+    if (t.sample > 90) add("warn", "busy sample screen", `${t.sample} words in the sample on ${where} (aim for 90)`);
   }
+  // Five-second test: the first screen shows the product (a sample or screenshot) or a photo.
+  const firstVisual = [...document.querySelectorAll("[data-sample], img, video, picture, canvas, main *, body > *")].some(el => {
+    if (!visible(el) || el.closest("nav, footer")) return false;
+    const r = el.getBoundingClientRect();
+    if (r.top > innerHeight * 0.95 || r.bottom < 0) return false;
+    const area = Math.min(r.width, innerWidth) * (Math.min(r.bottom, innerHeight) - Math.max(r.top, 0));
+    if (area < 0.06 * innerWidth * innerHeight) return false;
+    if (el.matches("[data-sample]") || /^(IMG|VIDEO|PICTURE|CANVAS)$/.test(el.tagName)) return true;
+    return /url\(/.test(getComputedStyle(el).backgroundImage);
+  });
+  if (!firstVisual && ["image", "product"].includes(opts.kind)) add("warn", "inspect the first-screen visual", "no large media or sample detected; judge workflow clarity from the rendered opening");
 
   // Space between sections, strong colour bands, heading edges.
   const box = el => { const r = el.getBoundingClientRect(); return { top: r.top + scrollY, bottom: r.bottom + scrollY, left: r.left, width: r.width }; };
@@ -144,7 +156,7 @@ function audit(opts) {
   // A card, table or panel as the opening.
   if (innerWidth >= 1000 && opts.kind !== "product") {
     const hold = [...document.querySelectorAll("main *, body > *")].filter(el => {
-      if (!visible(el) || /^(SECTION|MAIN|HEADER|FORM|NAV|FOOTER|BODY)$/.test(el.tagName) || el.closest("nav, footer, form")) return false;
+      if (!visible(el) || /^(SECTION|MAIN|HEADER|FORM|NAV|FOOTER|BODY)$/.test(el.tagName) || el.closest("nav, footer, form, [data-sample]") || el.querySelector("[data-sample]")) return false;
       const r = el.getBoundingClientRect(), s = getComputedStyle(el);
       if (r.top > innerHeight * 0.85 || r.width < 0.35 * innerWidth || r.width > 0.97 * innerWidth || r.height < 120) return false;
       const boxed = (px(s.borderTopWidth) && px(s.borderLeftWidth)) || (s.backgroundColor !== "rgba(0, 0, 0, 0)" && s.backgroundColor !== getComputedStyle(el.parentElement).backgroundColor) || s.boxShadow !== "none" || el.tagName === "TABLE";
@@ -154,7 +166,7 @@ function audit(opts) {
       if (open && rows.length > 2 && rows.at(-1) >= 3 * rows[rows.length >> 1] && rows.at(-1) >= 0.22 * innerHeight && [...el.querySelectorAll("*")].some(x => visible(x) && px(getComputedStyle(x).fontSize) >= h1s)) return false;
       return boxed && !el.querySelector("h1") && words(text(el)) >= 10;
     });
-    if (hold.length) add("fail", "the opening is a card, table or panel", `${Math.round(hold[0].getBoundingClientRect().width)}px wide, ${words(text(hold[0]))} words: "${short(text(hold[0]))}" (draw the record itself; samples start in section two; --kind product for a real product)`);
+    if (hold.length) add("fail", "the opening is a card, table or panel", `${Math.round(hold[0].getBoundingClientRect().width)}px wide, ${words(text(hold[0]))} words: "${short(text(hold[0]))}" (make it one polished product view marked data-sample, or lead with a photo; --kind product for a real product)`);
   }
   // A figure broken over two lines.
   for (const el of document.body.querySelectorAll("*")) {
@@ -351,6 +363,7 @@ async function measureOverMedia({ png, items }) {
 let fails = 0;
 let warns = 0;
 for (const [name, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]]) {
+  if (opts.device && opts.device !== "both" && opts.device !== name) continue;
   const page = await browser.newPage({ viewport: { width, height } });
   // Script errors: a crash stops tabs, menus and motion while the screenshot still looks fine.
   const crashes = [];
