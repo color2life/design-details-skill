@@ -4,7 +4,7 @@ Use in step 3 (directions) and step 6 (the built page). Judge the rendered page 
 
 ## 1. Screenshots
 
-- Desktop at 1440 × 900 and phone at 390 × 844. Add 1920 wide if the layout has a maximum width.
+- Use the requested device scope. Default to desktop at 1440 × 900 and phone at 390 × 844.
 - The full page, plus the first screen on its own.
 - Check the intended fonts actually rendered.
 
@@ -36,7 +36,7 @@ Then the whole page:
 
 ## 4. What to show the designer
 
-- Screenshots, desktop and phone, beside the reference images.
+- Screenshots, at the requested widths, beside any inspected reference images.
 - One line per section: what it borrowed and from which reference.
 - What you checked, and what you could not check (motion, real devices, missing material).
 - The list of placeholders waiting for real material.
