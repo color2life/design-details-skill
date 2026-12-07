@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Keeps a short record of each page's look so the next page does not repeat it.
-//   node look-log.mjs pick  <log.json> [--not swiss/poster] [--not raw/zine]   (draws from every version)
+//   node look-log.mjs pick  <log.json> [--light] [--not swiss/poster] [--not raw/zine]   (draws from every version; --light skips dark grounds)
 //   node look-log.mjs check <log.json> <look.json>
 //   node look-log.mjs add   <log.json> <look.json>
 // look.json: {"page","flavour":"editorial/fashion","fonts":[],"colours":[],"heroShape","heroObject":["receipt","card"],"references":[]}
@@ -35,14 +35,17 @@ if (command === "pick") {
   const last = family(recent.at(-1)?.flavour);
   const used = new Set(recent.map((l) => norm(l.flavour ?? "")));
   const not = [];
-  for (let i = 0; i < rest.length; i += 2) {
-    if (rest[i] !== "--not" || !rest[i + 1]) stop("Use: pick <log> [--not <flavour/version>] (two at most)");
-    not.push(norm(rest[i + 1]));
+  const light = rest.includes("--light");
+  const args = rest.filter((a) => a !== "--light");
+  for (let i = 0; i < args.length; i += 2) {
+    if (args[i] !== "--not" || !args[i + 1]) stop("Use: pick <log> [--light] [--not <flavour/version>] (two at most)");
+    not.push(norm(args[i + 1]));
   }
   if (not.length > 2) stop("At most two exclusions.");
   const all = Object.entries(VERSIONS).flatMap(([f, vs]) => vs.map((v) => `${f}/${v}`));
   for (const n of not) if (!all.includes(n)) stop(`Unknown version: ${n}. One of: ${all.join(", ")}`);
-  const options = all.filter((o) => !not.includes(o) && family(o) !== last && !used.has(o));
+  const DARK = ["atmospheric/night", "atmospheric/film", "atmospheric/gallery", "editorial/report"];
+  const options = all.filter((o) => !not.includes(o) && family(o) !== last && !used.has(o) && !(light && DARK.includes(o)));
   if (!options.length) stop("Every option repeats a recent page.");
   // Choose the flavour first, so listing more versions of one does not favour it.
   const families = [...new Set(options.map(family))];

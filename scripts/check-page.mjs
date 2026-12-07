@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Design Details page checker: what a script can see on a rendered page.
-// Usage: node scripts/check-page.mjs <page.html | URL> [--kind type|image|product|object|structure|quiet] [--headline "supplied headline"] [--squint folder] [--device desktop|phone|both]
+// Usage: node scripts/check-page.mjs <page.html | URL> [--kind type|image|product|object|structure|quiet] [--headline "supplied headline"] [--squint folder]
 // --squint saves each desktop and phone screen blurred and grey, to judge what stands out.
 // --headline fails when the page's h1 differs; --kind warns on poster type where the kind is not type-led.
 // Mark a sample product screen's outer element data-sample: its words are counted apart.
@@ -17,7 +17,7 @@ const opts = {};
 let target;
 let bad = false;
 for (let i = 0; i < args.length; i++) {
-  if (["--kind", "--headline", "--squint", "--device"].includes(args[i])) {
+  if (["--kind", "--headline", "--squint"].includes(args[i])) {
     const v = args[i + 1];
     if (!v || v.startsWith("--")) bad = true;
     opts[args[i++].slice(2)] = v;
@@ -25,9 +25,8 @@ for (let i = 0; i < args.length; i++) {
   else target = args[i];
 }
 if (opts.kind && !KINDS.includes(opts.kind)) bad = true;
-if (opts.device && !["desktop", "phone", "both"].includes(opts.device)) bad = true;
 if (!target || bad) {
-  console.error("Usage: node scripts/check-page.mjs <page.html | URL> [--kind " + KINDS.join("|") + "] [--headline \"supplied headline\"] [--squint folder] [--device desktop|phone|both]");
+  console.error("Usage: node scripts/check-page.mjs <page.html | URL> [--kind " + KINDS.join("|") + "] [--headline \"supplied headline\"] [--squint folder]");
   process.exit(2);
 }
 const url = /^https?:\/\//.test(target) ? target : pathToFileURL(path.resolve(target)).href;
@@ -110,7 +109,36 @@ function audit(opts) {
     if (el.matches("[data-sample]") || /^(IMG|VIDEO|PICTURE|CANVAS)$/.test(el.tagName)) return true;
     return /url\(/.test(getComputedStyle(el).backgroundImage);
   });
-  if (!firstVisual && ["image", "product"].includes(opts.kind)) add("warn", "inspect the first-screen visual", "no large media or sample detected; judge workflow clarity from the rendered opening");
+  if (!firstVisual) add("warn", "first screen shows no product and no photo", "a buyer cannot see what the product is (add a polished data-sample screen or a photo of the people it serves)");
+
+  // Sample screens look like software: interface parts, at most six rows.
+  const roundish = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width >= 4 && r.height >= 4 && px(s.borderTopLeftRadius) >= Math.min(r.width, r.height) / 2 - 1; };
+  const hasFill = e => { const s = getComputedStyle(e); return s.backgroundColor !== "rgba(0, 0, 0, 0)" || px(s.borderTopWidth) > 0 || s.backgroundImage !== "none"; };
+  for (const sample of document.querySelectorAll("[data-sample]")) {
+    if (!visible(sample) || sample.parentElement.closest("[data-sample]")) continue;
+    const kids = [...sample.querySelectorAll("*")].filter(visible);
+    const avatar = kids.some(e => (e.tagName === "IMG" && e.getBoundingClientRect().width <= 96) || (roundish(e) && hasFill(e) && e.getBoundingClientRect().width >= 18 && e.getBoundingClientRect().width <= 64 && Math.abs(e.getBoundingClientRect().width - e.getBoundingClientRect().height) < 3));
+    const control = kids.some(e => /^(BUTTON|INPUT|SELECT|TEXTAREA)$/.test(e.tagName) || e.getAttribute("role") === "button" || e.getAttribute("role") === "tab");
+    const pill = kids.some(e => { const r = e.getBoundingClientRect(); return hasFill(e) && roundish(e) && r.width > r.height * 1.6 && r.height <= 32 && words(text(e)) >= 1 && words(text(e)) <= 4; });
+    const label = short(text(sample));
+    const parts = [avatar && "avatar", control && "button or field", pill && "status pill"].filter(Boolean);
+    if (parts.length < 2) add("fail", "sample screen is text only", `has ${parts.join(", ") || "no interface parts"}; needs at least two of: avatar, button or field, status pill: "${label}"`);
+    const lines = new Set(kids.filter(e => textEls.includes(e)).map(e => Math.round(e.getBoundingClientRect().top / 8)));
+    if (lines.size > 11) add("fail", "sample screen is a data dump", `${lines.size} lines of text (at most six rows plus a header): "${label}"`);
+    else if (lines.size > 9) add("warn", "busy sample screen rows", `${lines.size} lines of text: "${label}"`);
+  }
+
+  // Data dumps and decorative timelines on the page ground.
+  for (const list of document.querySelectorAll("ul, ol, table, [role=list]")) {
+    if (!visible(list) || list.closest("[data-sample], nav, footer") || list.parentElement.closest("ul, ol, table")) continue;
+    const rows = [...list.querySelectorAll(":scope > li, :scope > tr, :scope > tbody > tr, :scope > [role=listitem]")].filter(visible);
+    if (rows.length > 6) add("fail", "long list on the page (data dump)", `${rows.length} rows: "${short(text(list))}" (show it as small sample moments)`);
+  }
+  const dots = [...document.querySelectorAll("main *, body > *")].filter(e => visible(e) && !e.closest("[data-sample], nav, footer") && roundish(e) && hasFill(e) && e.getBoundingClientRect().width <= 20 && Math.abs(e.getBoundingClientRect().width - e.getBoundingClientRect().height) < 2);
+  const rowsOfDots = new Map();
+  for (const d of dots) { const k = Math.round((d.getBoundingClientRect().top + scrollY) / 10); rowsOfDots.set(k, (rowsOfDots.get(k) || 0) + 1); }
+  const dotLine = [...rowsOfDots.values()].some(n => n >= 5);
+  if (dotLine) add("fail", "dot timeline or track on the page ground", "show time inside a sample screen (progress bar, calendar, due pill)");
 
   // Space between sections, strong colour bands, heading edges.
   const box = el => { const r = el.getBoundingClientRect(); return { top: r.top + scrollY, bottom: r.bottom + scrollY, left: r.left, width: r.width }; };
@@ -218,12 +246,6 @@ function audit(opts) {
     else if (n > 6) add("warn", "hero headline over six words", `${n} words (fine for image-, product-, structure-led or quiet directions): "${short(text(h1))}"`);
   }
 
-  // Clean SaaS permits a neutral second line of the hero as a single unit.
-  const cleanLine = h1?.lastElementChild;
-  const markedLine = cleanLine?.matches("[data-clean-saas-line]") && words(text(cleanLine)) >= 2;
-  const channels = markedLine && getComputedStyle(cleanLine).color.match(/^rgb\((\d+),\s*(\d+),\s*(\d+)\)$/);
-  const neutralLine = channels && Math.max(...channels.slice(1)) - Math.min(...channels.slice(1)) <= 24;
-
   // Labels above headings and accent words inside headings.
   for (const h of document.querySelectorAll("h1, h2, h3")) {
     if (!visible(h)) continue;
@@ -241,7 +263,7 @@ function audit(opts) {
       if (!visible(child) || !text(child) || text(child) === text(h)) continue;
       const cs = getComputedStyle(child);
       if (cs.fontStyle !== hs.fontStyle) add("fail", "italic accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
-      else if (cs.color !== hs.color && !(h === h1 && child === cleanLine && neutralLine)) add("fail", "coloured accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
+      else if (cs.color !== hs.color) add("fail", "coloured accent word in a heading", `"${short(text(child))}" in "${short(text(h))}"`);
     }
   }
 
@@ -263,7 +285,6 @@ function audit(opts) {
     return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
   };
   const overMedia = [];
-  const cleanLineWithContrast = markedLine ? cleanLine : null;
   const isLarge = s => px(s.fontSize) >= 24 || (px(s.fontSize) >= 18.66 && Number(s.fontWeight) >= 700);
   // Where the words themselves are, in page coordinates, and their colour: measured against the pixels behind them.
   const spot = el => {
@@ -275,7 +296,7 @@ function audit(opts) {
       range.selectNodeContents(n);
       for (const q of range.getClientRects()) if (q.width > 2 && q.height > 2) rects.push([q.left + scrollX, q.top + scrollY, q.width, q.height]);
     }
-    overMedia.push({ text: short(text(el)), fg: rgba(s.webkitTextFillColor || s.color), need: isLarge(s) && el !== cleanLineWithContrast ? 3 : 4.5, rects });
+    overMedia.push({ text: short(text(el)), fg: rgba(s.webkitTextFillColor || s.color), need: isLarge(s) ? 3 : 4.5, rects });
   };
   const low = [];
   // Pictures, films and painted layers anywhere on the page, in page coordinates.
@@ -302,7 +323,7 @@ function audit(opts) {
     if (!bg) { spot(el); continue; }
     const [l1, l2] = [lum(fg), lum(bg)].sort((a, b) => b - a);
     const ratio = (l1 + 0.05) / (l2 + 0.05);
-    if (ratio < (isLarge(s) && el !== cleanLineWithContrast ? 3 : 4.5)) low.push(`${ratio.toFixed(1)}:1 "${short(text(el))}"`);
+    if (ratio < (isLarge(s) ? 3 : 4.5)) low.push(`${ratio.toFixed(1)}:1 "${short(text(el))}"`);
   }
   if (low.length) add("fail", "low contrast text", `${low.length} elements, e.g. ${low.slice(0, 4).join("; ")}`);
 
@@ -370,7 +391,6 @@ async function measureOverMedia({ png, items }) {
 let fails = 0;
 let warns = 0;
 for (const [name, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]]) {
-  if (opts.device && opts.device !== "both" && opts.device !== name) continue;
   const page = await browser.newPage({ viewport: { width, height } });
   // Script errors: a crash stops tabs, menus and motion while the screenshot still looks fine.
   const crashes = [];

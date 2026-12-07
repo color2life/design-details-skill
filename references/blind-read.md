@@ -6,18 +6,16 @@ Self-graded checks fail: the maker sees the idea, not the page. Twice in the pro
 
 **What they get:** only the images. No brief, name, idea, file names or hints.
 
-**Clean SaaS override.** Show the single built opening at each requested width. Ask the reader what the software does, who uses it, what the sample shows and what they would click. Record any trust or comprehension problem. The fact, readability and task-clarity gates apply; a neutral answer about recommending the design does not fail this mode. Use the full-page read for the remainder.
-
-**Opening read** (step 3, each study at each requested width; again on the built first screen). Ask, word for word:
+**Opening read** (step 3, each study at 1440 and 390; again on the built first screen). Ask, word for word:
 
 1. Write every number, date, name and status you read, as you read it.
-2. What is being offered, who uses it, and what would you do next? Which visible detail told you?
+2. What does this business do, and what is happening in the picture?
 3. Cover every word. What does the picture alone tell you: a count, a time, a difference, a route, or only a subject (a farm, a clock, a syringe)?
 4. What is the biggest thing on the screen, in at most five words?
 5. Look away. What do you remember? Would you tell someone about it: yes or no?
 6. What confused you for a moment?
 
-**Page read** (step 6, the built page in screen-high slices, requested widths):
+**Page read** (step 6, the built page in screen-high slices, both widths):
 
 1. For each slice: the first thing you see, and whether it is words, a table, a form, or a picture made from the content.
 2. Which two slices are arranged most alike? Which slice is the dullest, and which would you keep for a gallery?
@@ -27,8 +25,8 @@ Self-graded checks fail: the maker sees the idea, not the page. Twice in the pro
 
 **What the answers do** (they are gates, not notes):
 
-- A number, name or status outside the fact sheet and declared sample data, or that the reader first took for something else, is a **wrong fact**: redraw it. A legend does not rescue it.
-- The biggest thing is named as a card, box, panel, form, chart, dashboard or screen: **rebuild the opening** from the next idea, not the same idea restyled. A real or clearly labelled sample product view passes when the reader can name the workflow it shows.
+- A number, name or status that is not on the fact sheet, or that the reader first took for something else, is a **wrong fact**: redraw it. A legend does not rescue it.
+- The biggest thing is named as a card, box, panel, form, chart, dashboard or screen: **rebuild the opening** from the next idea, not the same idea restyled. (A page whose kind is product-led, with a real product, is excepted.)
 - The picture alone shows only a subject or a symbol of the trade (a clock for time, a syringe for medicine, a lock for security), no fact: change the idea. A symbol earns a "yes" in question 5 without saying anything.
 - "Would not tell someone", or the business guessed wrong: rebuild or change the idea.
 - A drawn count that does not match its words is a wrong fact.

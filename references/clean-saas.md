@@ -1,25 +1,34 @@
-# Clean SaaS
+# Clean SaaS mode
 
-Use this route for a SaaS marketing page when the designer selects safe ambition or explicitly requests Clean SaaS. Keep supplied brand constraints and viewport scope. If a brief says “you choose” and safe, select this mode directly. Distinctive and extreme briefs keep the usual direction workflow.
+For safe ambition: a homepage a buyer trusts in five seconds, like the best plain SaaS sites. No concept, no diagrams, no tricks. Quality comes from finish, not from an idea. Build the product moments from `references/sample-screens.html`.
 
-## From brief to page
-1. Read the project and record the fact sheet. Clarify only missing decisions that materially affect the page. For conflicting facts, preserve the source in the notes and use the unambiguous part in the public copy where possible. If a date and weekday conflict, show the date. If a stated owner count conflicts with the task records, show the owners by name.
-2. Use one direction. Skip the flavour draw, five opening ideas, alternative-direction gate and signature-move budget. If the run includes MCP, inspect a few compatible references for hierarchy, spacing and sample size. If the designer supplies Juice examples, study their section jobs and content density. The mode also works without either source.
-3. Set a white or near-white ground, one sans-serif family, one accent and ample space. Place samples on soft grey rounded panels. Set the second headline line in a neutral grey with at least 4.5:1 contrast. Preserve the supplied words. Let the hero and lower panels enter gently where useful. Respect reduced motion and keep content visible without animation.
-4. Build the whole page in the order below. Go straight to the build and review steps. An explicit instruction to pause for approval still applies.
+## Steps (replace steps 2 to 4 of the skill)
+1. Fact sheet and questions as in step 1; no flavour menu. Record the answers.
+2. MCP: search for clean product-led SaaS sections to check proportions and spacing (light hero with centred headline and product picture; alternating feature rows; benefit columns; pricing). Two or three references are enough; write composition studies for them.
+3. One direction only. Write its plan (type, palette, the samples per section, the photos) and build.
+4. Then step 5 onwards of the skill: build, check, blind read, fact check, designer rounds.
 
-## Section order
-- Navigation with the product name, useful section links and the primary action.
-- Centred headline, short explanation, one primary button and a large image below. Use a product view or a relevant photo with a readable product sample.
-- Two-column statement with a short heading and one sentence.
-- Three alternating feature rows. Give each a short heading, two lines of copy and a different [sample product moment](sample-screens.md).
-- Three benefit columns with simple icons. Translate the supplied mechanisms into concrete buyer outcomes. Use qualitative benefits supported by the brief. Examples for onboarding include seeing outstanding work, giving owners a due date and reusing a role template.
-- One wide people photograph with an intentional crop. Record permission or placeholder status. A placeholder supplied for a test stays in the test.
-- Include supplied integrations and templates. Use names as text where appropriate.
-- Pricing with the supplied amount, billing unit, inclusions and action. Omit unsupported offers or amounts.
-- Simple footer with the brand, purpose and required credits.
+## Look (fixed)
+- Light page: white or near-white ground; soft grey rounded panels (one radius, 16 to 20px) holding the samples.
+- One sans family (Google Fonts) at two weights; no serif display unless the brand has one.
+- One strong accent colour for buttons and highlights; ink near-black; secondary text mid-grey (contrast-checked).
+- Headline: two shades: line one ink, line two grey (if the supplied headline has two clauses, split there).
+- Generous, even spacing between sections (about 120 to 160px on desktop).
+- Gentle motion: headline lines rise in, then the picture; panels fade and lift on scroll; ticks appear; all off under reduced motion.
 
-Omit a section only when its content cannot be supported; record the reason. Keep copy short. Exclude invented social proof, decorative diagrams, dot timelines, poster typography and dense text-only samples.
+## Page recipe (in this order; drop a section only if the brief has nothing for it)
+1. **Nav:** name in type, three or four links, one filled button.
+2. **Hero:** centred headline, one short line, one button (plus one text link at most). Below it, one large picture full content width with a rounded corner: a polished sample product screen, or a people photo with a sample card overlapping it.
+3. **Statement:** two columns: a short heading left, one or two sentences right.
+4. **Three feature rows:** alternate text and sample (text left/sample right, then swapped). Each: a heading of three to five words and two lines of text beside one small sample screen on a soft panel ([sample screens](sample-screens.md)). Each sample shows a different moment of the product.
+5. **Three benefit columns:** thin line icon, heading, one or two lines. Only facts from the brief.
+6. **One large people photo,** full content width, rounded.
+7. **Supplied extras** (integrations as plain names, templates, etc.) in the same quiet style.
+8. **Pricing:** the price large, one line, one button.
+9. **Footer:** name, one line, credits, copyright.
 
-## Acceptance
-Retain accessibility, the page checker, independent blind read, fact check and designer rounds. Give the checker the selected device scope. For the two-shade heading, mark the complete grey line with data-clean-saas-line and demonstrate the required contrast. Review the full page for alternating rows, useful controls, hierarchy and image crops. Evaluate the opening on product recognition, credibility, the next action and whether readers understand the shown workflow. Record memorability as feedback. A reader's willingness to recommend the design is optional in this mode. Report remaining content, rights or booking-integration issues separately from the visual verdict.
+## Checker note
+The checker may report the two-shade headline as a "coloured accent word". In this mode that one finding is expected; keep the grey line at 4.5:1 contrast or better and say so. Fix everything else.
+
+## Never in this mode
+Customer logos, testimonials, ratings or customer counts unless supplied; dot timelines, rulers, charts used as decoration; giant poster type; dark themes unless the brand is dark; more than one accent colour; a sample that is only rows of text.

@@ -6,7 +6,7 @@ The reviewer is ideally a fresh helper with no memory of the build. Give it only
 
 ## 1. Look first
 
-- Screenshots at the requested widths: the first screen alone, then every section on its own frame. Never review from the code.
+- Screenshots at 1440 and 390 wide: the first screen alone, then every section on its own frame. Never review from the code.
 - Look at each frame before reading anything about it. Judge what is visible, not what was intended.
 
 ## 2. A verdict for every section
@@ -37,15 +37,14 @@ A move that would fit any page is not a move. If the section needs a new layout 
 
 After the sections, look at the page top to bottom and check:
 
-- **Five seconds:** ask the reader what is being offered, who uses it, and what they can do next. For software, ask which action or result convinced them. If they describe the prop alone, revise the opening and read it again.
-- **Follow the promise:** try the sample CTA and follow one action through to its destination or visible result. Check the initial, changed and reversed states wherever the control is reversible.
+- **Five seconds (asked first, every round):** looking only at the first screen for five seconds, would a buyer see what the product is and trust it enough to book? Answer yes or no, and point at what decides it. A no means the hero cannot be approved, however clever it is: it needs the product (a polished sample screen) or the people it serves (a photo), with depth and colour, before anything else.
 - **Does it look finished and expensive?** Would it pass as a shipped site at this company's level? Mark any section that looks sketched, wireframe-like or like a text document "half done", and say what would finish it (a polished sample screen, a real photo, fewer words).
 - **Does it feel generated?** Answer honestly, and point at the part that does: too many tricks, a category costume, the same skeleton in every section, small grey text, stand-in pictures that do not match. This question comes first.
 - **Calm:** is there one focus on every screen of the squint frames? Name each tie. Are the spaces between sections even, do headings share two or three left edges, are there at most two strong bands besides the signature? Name what could be removed without loss, on each screen.
 - **Flavour:** does every section wear the chosen flavour, or has a section reference brought its own look in?
 
-- **Facts:** every state, number, name, date and time seen in the frames matches the fact sheet or declared sample data, drawings included. One wrong fact means the verdict cannot be ship. A fact that "may read as" something else is wrong, key or no key.
-- **Samples:** labelled with the one word; a sample in the opening is one polished product view with the supplied example or consistent illustrative data, not a row of small cards.
+- **Facts:** every state, number, name, date and time seen in the frames matches the fact sheet, drawings included. One wrong fact means the verdict cannot be ship. A fact that "may read as" something else is wrong, key or no key.
+- **Samples:** labelled with the one word. Does each one look like real software (frame, avatars, pills, a button or field, at most six rows, one live detail), or like a table of the brief's facts? A text-only list in a box is "basic", wherever it sits.
 - **The object:** does it carry a true fact, and come back at least twice as a mark with new, true facts, smaller? For an app: does the first screen show what it does?
 - **Blending neighbours:** two sections next to each other with the same shape or background, so they read as one.
 - **Rhythm:** a quiet section after every rich one; at most three sections hold the scroll.

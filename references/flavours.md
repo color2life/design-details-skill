@@ -33,7 +33,7 @@ These are starting points, not themes. The designer can mix two ("Swiss with war
 1. From the brief, choose **three flavours that could suit it and one wild card** that the category would never use. The category default may be one of the three only if the designer's words point to it.
 2. For each, find **two or three real websites in the MCP** that show it: search with your own words for the flavour as it would look on screen (not the flavour name), or browse `list_websites`, then confirm with `get_website_design` and the images. Show the images, not a description.
 3. Ask: "Which flavour, or a mix of two?" One line per option: its name, what it would mean for this business, and the sites shown.
-4. If the designer says "you choose", do not choose and do not build the pool: the script holds every version and draws one. `node scripts/look-log.mjs pick design-details-looks.json`. You may exclude at most two that truly cannot suit the visitor, with a reason each, before drawing: `--not playful/game`. Keep the first draw.
+4. If the designer says "you choose", do not choose and do not build the pool: the script holds every version and draws one. `node scripts/look-log.mjs pick design-details-looks.json`. You may exclude at most two that truly cannot suit the visitor, with a reason each, before drawing: `--not playful/game`. Keep the first draw. **Software and tools start light:** for a software product, add `--light`; the draw then skips dark-ground versions (atmospheric night, film and gallery, editorial report). A dark page needs the brand or the designer to ask for it.
 5. Without the MCP, describe each version in one line instead of showing sites.
 
 ## How it is used
