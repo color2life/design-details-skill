@@ -2,6 +2,8 @@
 
 The flavour is the page's look: type, colour, how photos are treated, surfaces, corners and rules. The designer chooses it in step 1. It is never left to the model, because a model left alone dresses each business in its category's costume (dark serif for luxury, mono grids for tech, beige for wellness), and that is the first thing that makes a page feel generated.
 
+For software briefs, also offer [Modern SaaS](modern-saas.md) when appropriate. An explicit selection uses its bundled direction directly. Clean SaaS selects it by default. Other briefs keep the flavour selection below.
+
 ## The menu
 
 | Flavour | Type | Colour | Pictures | Surface |
