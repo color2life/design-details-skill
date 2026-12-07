@@ -1,8 +1,8 @@
 ---
 name: design-details
-description: Design and build an original, ambitious website page with the designer in the loop, using real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
+description: Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.14.0"
+  version: "1.15.0"
 ---
 
 # Design Details
@@ -32,7 +32,11 @@ A clever concept on an unfinished page loses to a plain template that looks like
 
 ## Clean SaaS mode (safe ambition)
 
-When the ambition is **safe**, or the brief asks for a clean or trusted SaaS page, follow [Clean SaaS](references/clean-saas.md) instead of the flavour menu, the five ideas, the two directions and the move budget. It uses one fixed, proven page recipe and spends the effort on finish: real-looking product samples, good people photos, short copy, calm spacing. Everything else in this skill still applies: the fact sheet, never inventing claims, the type floor, accessibility, the checker, the blind read, the fact check and the designer rounds.
+For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Its default art direction is [Modern SaaS](references/modern-saas.md). The recipe sets the section jobs. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
+
+An explicit “Modern SaaS” request selects this built-in direction. With no ambition specified, use Clean SaaS. With explicitly distinctive or extreme ambition, keep that ambition’s planning and review steps and use Modern SaaS as the selected flavour. Skip the flavour menu and draw once a direction is selected. Honour the requested number and scope of outputs: one complete page by default in Clean SaaS, multiple complete pages when requested, or studies only when requested. Retain fact checks, accessibility, the checker, blind reads and designer review.
+
+For Modern SaaS or Clean SaaS, proceed with bundled guidance when MCP is unavailable. When the user specifies skill-only, skip reference searches, external reference IDs and reference-comparison deliverables throughout. Apply any explicitly requested MCP requirement before falling back.
 
 ## Decision hierarchy
 
@@ -77,7 +81,7 @@ After the flavour is confirmed, record a page direction: audience, visitor objec
 
 For each candidate, inspect its image and assess its communication fit, content capacity, compatibility with the page direction, adjacent section rhythm and adaptation cost. Reject candidates that require a competing visual language or distort the content. Rank novelty only among suitable candidates. Use the existing MCP query fields to express the section job and relevant direction attributes; do not invent new API parameters.
 
-If the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp`, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
+For other directions with no standalone route selected, if the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp`, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
 
 With it connected, follow [the MCP guide](references/mcp.md). Search two ways:
 
