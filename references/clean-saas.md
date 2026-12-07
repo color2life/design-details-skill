@@ -3,12 +3,12 @@
 For safe ambition: a homepage a buyer trusts in five seconds, like the best plain SaaS sites. No concept, no diagrams, no tricks. Quality comes from finish, not from an idea. Build the product moments from `references/sample-screens.html`.
 
 ## Steps (replace steps 2 to 4 of the skill)
-1. Fact sheet and questions as in step 1; no flavour menu. Record the answers.
-2. MCP: search for clean product-led SaaS sections to check proportions and spacing (light hero with centred headline and product picture; alternating feature rows; benefit columns; pricing). Two or three references are enough; write composition studies for them.
-3. One direction only. Write its plan (type, palette, the samples per section, the photos) and build.
+1. Record the fact sheet and outstanding brief decisions. Use [Modern SaaS](modern-saas.md) by default or honour the supplied art direction. Skip the flavour draw.
+2. For standalone use, plan from the bundled direction, sample patterns and brief. When MCP is connected and requested or allowed, inspect two or three compatible references for proportions, spacing and imagery. Record which choices they informed.
+3. Build one complete page by default. When the designer requests several, apply the variation guidance in Modern SaaS and plan each complete page. Record type, palette, hero subject and later product moments for each.
 4. Then step 5 onwards of the skill: build, check, blind read, fact check, designer rounds.
 
-## Look (fixed)
+## Default look (adapt to an explicit art direction or brand)
 - Light page: white or near-white ground; soft grey rounded panels (one radius, 16 to 20px) holding the samples.
 - One sans family (Google Fonts) at two weights; no serif display unless the brand has one.
 - One strong accent colour for buttons and highlights; ink near-black; secondary text mid-grey (contrast-checked).
