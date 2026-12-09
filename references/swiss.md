@@ -25,3 +25,7 @@ For a ferry timetable, lead with the next sailing. Align its time with later dep
 Inspect the opening in grayscale. Which value leads, and can you identify the active choice? At 360px, compare adjacent entries without scrolling back to a header. Test the longest real label, a missing value and two similar numbers. Trace the alignment from lead to records and correct any shift that suggests a different relationship.
 
 For a human-work brief, grid the photograph around the interaction: align its edge with the heading or comparison below, and keep the gesture intact. Use a tighter gap for a label and its value than for separate records. At desktop width judge section spacing by tracing the shared alignment edges through the full page.
+
+### Edit a dense working section
+
+Use the primary axis of the task as the page structure. When visitors scan topics, allocate the full measure to a single index and unfold the active topic's detail on its own alignment edge. Integrate the introduction into its heading or margin. Use one accent at the exact point of attention. Remove panel backgrounds, repeated labels and rules that duplicate the column alignment. At reduced scale, check that the entries and the exception remain legible as a single composition.
