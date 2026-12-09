@@ -23,3 +23,7 @@ For a coastal stay, open from inside the cabin looking through the doorway towar
 ## Mobile and visual review
 
 At 390 px, try a 20 px inset and 30–36 px heading. Select a portrait crop that preserves the doorway or microphone. Move text below the image if it obscures that detail. Review wide and narrow screenshots with film paused, then with reduced motion enabled. Can someone identify the offer, find the practical facts and take the next step from the stills alone? Check captions and focus indicators against the brightest and darkest portions of the media.
+
+### Apply the shared desktop benchmark
+
+Use the [desktop spacing benchmark](layout.md) to pace the transition from an establishing photograph to practical information. Space within the image can supply the hero inset: preserve a quiet area around the line of type and keep the subject visible. Give a full-bleed scene its own edge; attach the caption closely and allow a larger pause before the next subject. Check the lightest and darkest portions at reading size and the change of scene at thumbnail size.
