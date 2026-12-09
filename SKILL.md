@@ -2,7 +2,7 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.15.0"
+  version: "1.15.1"
 ---
 
 # Design Details
@@ -21,7 +21,7 @@ A clever concept on an unfinished page loses to a plain template that looks like
 
 - **The five-second test.** On the first screen, a buyer sees what the product is and would trust it: the product itself (real screens, or a polished sample screen), or the people and place it serves (a real or free-licensed photo). An abstract diagram, chart or drawn timeline alone does not pass.
 - **People when the subject is human.** For services and software about people (hiring, health, teams, care, learning), use free-licensed photos of people where the brief allows, credited in the footer. One coherent photo grade across the page.
-- **Depth and colour.** Surfaces with quiet depth (panels, soft shadows, rounded corners kept to one radius), a calm page ground, and one strong accent colour used with intent. Not only type and lines on one flat ground.
+- **Depth and colour.** Use the chosen direction to establish hierarchy through depth, alignment, contrast or scale. Match edges, colour roles and imagery to that direction.
 - **The first screen moves.** A short, staged entrance (headline lines, then picture, then the rest) and small scroll-in moments lower down, all off under reduced motion ([motion](references/motion.md)).
 
 "Distinctive" means one memorable detail a typical site would not have, carried by this product: a labelled pointer on the sample screen, a reminder toast sliding in, an unusual crop of the photo. It is not a concept page in place of the product.
@@ -30,13 +30,15 @@ A clever concept on an unfinished page loses to a plain template that looks like
 - **No data dumps.** Never set a supplied record (a task list, a schedule, a price table) as one long table or list of more than six rows anywhere on the page. Spread it across small sample screens, one moment each, and cut the rest from view (list it for the designer). A long list is allowed only when the list itself is the product being sold (a menu, a timetable), and then it is designed as that product.
 - **No decorative diagrams.** No dot timelines, rulers, tracks, axes or connecting lines drawn on the page ground to stand for time or progress. Show time the way the product would: a progress bar, a calendar or a due-date pill inside a sample screen.
 
+Use the [art direction menu](references/flavours.md) in step 1. Offer brief-relevant choices and ask which the designer prefers. Honour a named selection immediately. Read its Markdown file before planning the opening and retain its mobile review guidance for the final render.
+
 ## Clean SaaS mode (safe ambition)
 
-For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Its default art direction is [Modern SaaS](references/modern-saas.md). The recipe sets the section jobs. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
+For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Offer [Modern SaaS](references/modern-saas.md) alongside brief-relevant alternatives from the flavour menu. If the designer delegates, use Modern SaaS for a clean software brief. If they already chose, proceed. Use the recipe to check required content coverage. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
 
 An explicit “Modern SaaS” request selects this built-in direction. With no ambition specified, use Clean SaaS. With explicitly distinctive or extreme ambition, keep that ambition’s planning and review steps and use Modern SaaS as the selected flavour. Skip the flavour menu and draw once a direction is selected. Honour the requested number and scope of outputs: one complete page by default in Clean SaaS, multiple complete pages when requested, or studies only when requested. Retain fact checks, accessibility, the checker, blind reads and designer review.
 
-For Modern SaaS or Clean SaaS, proceed with bundled guidance when MCP is unavailable. When the user specifies skill-only, skip reference searches, external reference IDs and reference-comparison deliverables throughout. Apply any explicitly requested MCP requirement before falling back.
+For any built-in art direction, proceed with bundled guidance when MCP is unavailable. When the user specifies skill-only, skip reference searches, external reference IDs and reference-comparison deliverables throughout. Apply any explicitly requested MCP requirement before falling back.
 
 ## Decision hierarchy
 
@@ -57,6 +59,8 @@ Choose by the brief and the material, not by what looks loudest. Type should be 
 
 ## Step 1 — Brief
 
+When inventing a comparison brief, choose a recognizable human activity, identify who is doing the work and select real photographs showing that activity. Reuse the same brief, supplied copy and image pool across the directions. Respect a supplied brief and its imagery constraints.
+
 Read the project first: brand, fonts, colours, tokens, `DESIGN.md`, components, stack. Keep what exists.
 
 Read the **look log**, `design-details-looks.json` in the project root, if there is one. It lists the last pages made with this skill: flavour, fonts, colours, hero shape, main object, references. Read the list only; do not open the old pages. Treat repetition in the last five entries as a diagnostic, not a prohibition. Reuse a font, reference or composition when it best serves the brand; explain meaningful repetition rather than forcing novelty.
@@ -65,7 +69,7 @@ Ask once, in one message, at most five questions, each with a suggested answer s
 
 - **Who and what:** audience, offer, the one action a visitor should take.
 - **Material:** what is real (photos, product, logo, copy), what can use free-licensed stand-ins, and what does not exist yet. If the business has a product but no screens were supplied, ask how to show it: real screens (send them or a working link), polished sample screens built for the page (suggested), or photos. Never offer sketches.
-- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer says "you choose", the script draws it, not you.
+- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer delegates, use Modern SaaS for clean software briefs and the flavour draw for other briefs.
 - **Ambition:** *safe* (familiar, quiet), *distinctive* (one memorable move per screen; the default) or *extreme* (gallery-level: compositions a typical site would never try, of any kind above).
 - **Scope:** which sections, and whether to see directions first (default: yes).
 
@@ -189,7 +193,7 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 
 ## Step 6 — Check, then show
 
-1. Render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
+1. For direction comparisons, follow the designer’s requested format. For desktop-only reviews, render the requested three or four complete sections at two desktop widths and apply desktop checks throughout. Otherwise render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Compare both renders with the selected direction. Apply the selected file’s mobile and composition checks. For a product page, name the first visible product decision and the later section that shows its consequence. If either is lost, revise the composition or mobile crop, render again and record the before/after difference. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
 2. Run the page checker from this skill's folder: `node scripts/check-page.mjs <page file or URL> --kind <type|image|product|object|structure|quiet> --headline "<the supplied headline>"` (leave `--headline` out when none was supplied; add `--squint <folder>` for the blurred screens). Fix every **fail** and every **warn** you can; a warn stays only when fixing it would break the idea, with that reason. It checks what a script can see (labels above headings, accent words, the type and text budgets, the supplied headline, uneven spacing, flat type, strong bands, heading edges, page word count, contrast (over pictures too), overflow, side-by-side filled buttons, script errors); it does not judge design.
 3. **Fact check.** Go down the fact sheet line by line against the rendered page, at both widths: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Apply the media validation checklist in [imagery and media](references/imagery.md); record asset provenance and page weight.
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.

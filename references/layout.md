@@ -13,6 +13,12 @@ Write these in `review/measures.md` (or beside the plan) before any styling, and
 - **Weight:** one normal, one strong. Strong marks the first thing to read; everything else is normal. Where most words are bold, nothing is.
 - **Surface:** one main background, the signature's own, and at most two strong full-width bands, in the brand's colours, placed where the page needs a change of pace. A quiet tint is not a band.
 
+## Desktop finish pass
+
+Review the full page at both desktop widths. Give each independent section a clear interval, then tune the smaller gaps inside it: captions sit near their images, prompts near their controls, and related facts share an alignment edge. Allow room around the section’s main subject as well as between sections. Account for both neighbours’ padding when measuring the visible gap.
+
+Temporarily hide decorative rules, panel outlines, shadows and persistent ornamental underlines. Restore a treatment only where the screenshot loses a meaningful boundary, hierarchy or interaction cue. When a section already changes ground colour, a second line at its edge rarely adds information. Avoid a card inside another card for a simple text record. Retain visible focus, selected states and recognizable links. Inspect the rendered result at reading size before delivery.
+
 ## One focus for each section
 
 Every section has three layers and no more:
@@ -49,7 +55,25 @@ Every number, mark and position drawn must be true: if three were flagged, three
 
 Neighbouring sections never share a column split. "Heading left, text right" appears once at most. Product rows sit on the page's ground with thin rules, not in a shadowed card.
 
+## Direct the first read
+
+Before styling each section, name the specific thing the visitor should recognize and the next detail that explains it. Use the brief’s actual decision, gesture or output. Generic labels such as “headline” and “product UI” give too little guidance.
+
+Match prominence to meaning. In a product-led opening, make the useful interaction readable at normal zoom. In a comparison or handoff, let the change or decision carry more weight than its category label. In a photo-led story, follow the opening gesture with its object or consequence. Give supporting controls and metadata a common quieter edge.
+
+Inspect the full desktop render at thumbnail size, then inspect each section at reading size. Record what actually catches the eye first and whether the meaningful text or gesture can be identified. If a generic heading, accent block or empty panel wins, first reduce the competitor, adjust the crop or regroup the elements. Increase the focal element’s scale only when it improves understanding. Preserve generous space and working controls. Render again before judging the revision.
+
 ## Squint
 
 1. **Squint:** `node scripts/check-page.mjs <page> --squint <folder>` saves every screen blurred and grey. Look at each: one shape stands out, the second is clearly second, groups are separate, empty areas look chosen. If two things tie, or the screen is an even grey, fix size, weight or space (not colour).
 2. **Space:** start at the left edge and at each section's top and bottom: do they land on your measures? Fix the odd ones.
+
+## Compare whole-page compositions
+
+When the designer asks for multiple art directions, keep the brief and image pool consistent. Sketch each page as four monochrome section silhouettes. Let the primary subject determine where the eye enters: an interaction can sit beneath a compact introduction, a photograph can span the canvas, or a typographic opening can hand off to evidence lower down. Vary the reading order and the relationship between adjacent sections where the story supports it. Compare full-page renders in one row. If the same column split recurs at the same point in every version, recompose the weakest sequence while preserving its spacing and legibility.
+
+When a designer asks for more air throughout, start at the space from navigation to hero content. Inspect each section's top and bottom padding as well as its headline-to-lead, evidence and action gaps. At 1440px test a generous 112–144px hero inset and 136–160px section padding, then adjust for the actual content. Preserve the grouping of captions and related controls. Keep direction-specific photo framing within the selected direction.
+
+### Approved desktop spacing benchmark
+
+For spacious desktop work, start with the approved Session Room proportions at 1440 px: about 130 px above the hero content, 100 px below it and 158 px on each side of an independent middle section. These are trial values measured from the desktop CSS. Inspect the combined interval when two sections share a ground. Group captions, labels and controls with their subjects; spend the larger spaces on changes of subject. Judge each section at reading size and the whole sequence at thumbnail size. Carry the spacing relationships, focal hierarchy and restrained decoration into each direction. Let the brief and direction determine the section order, image scale and edges. The inset tonal media mat belongs to Modern SaaS.
