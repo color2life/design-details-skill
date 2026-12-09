@@ -9,6 +9,8 @@ Six steps: brief, hunt for the boldest references, two directions (then stop), p
 - **Claude Code / agents that read skills:** copy this folder into your skills folder (for example `.claude/skills/design-details/`).
 - **ChatGPT or any other chat AI:** give it `SKILL.md` and the files in `references/`, then your brief.
 
+The seven built-in art directions are Modern SaaS, Editorial, Swiss, Warm craft, Raw, Playful and Atmospheric. Each has its own Markdown file. Choose from the [art direction menu](references/flavours.md) or name one in the brief.
+
 For a software homepage, ask for **Modern SaaS** to use the built-in art direction. For example, “Use Modern SaaS without MCP. Give me two complete desktop pages for this brief.” The variants share the brief and style but lead with different product moments. See [Modern SaaS](references/modern-saas.md).
 
 ## Connect the MCP
