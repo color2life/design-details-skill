@@ -13,6 +13,12 @@ Write these in `review/measures.md` (or beside the plan) before any styling, and
 - **Weight:** one normal, one strong. Strong marks the first thing to read; everything else is normal. Where most words are bold, nothing is.
 - **Surface:** one main background, the signature's own, and at most two strong full-width bands, in the brand's colours, placed where the page needs a change of pace. A quiet tint is not a band.
 
+## Desktop finish pass
+
+Review the full page at both desktop widths. Give each independent section a clear interval, then tune the smaller gaps inside it: captions sit near their images, prompts near their controls, and related facts share an alignment edge. Allow room around the section’s main subject as well as between sections. Account for both neighbours’ padding when measuring the visible gap.
+
+Temporarily hide decorative rules, panel outlines, shadows and persistent ornamental underlines. Restore a treatment only where the screenshot loses a meaningful boundary, hierarchy or interaction cue. When a section already changes ground colour, a second line at its edge rarely adds information. Avoid a card inside another card for a simple text record. Retain visible focus, selected states and recognizable links. Inspect the rendered result at reading size before delivery.
+
 ## One focus for each section
 
 Every section has three layers and no more:
