@@ -25,4 +25,4 @@ Read the first three entries at normal zoom. Can you compare their decisive fiel
 
 ### Apply the shared desktop benchmark
 
-Use the [desktop spacing benchmark](layout.md) outside the working artifact. Give a programme or index generous space to begin; keep comparable entries close enough to scan. Introduce a break where the visitor changes tasks. Start with aligned columns and a single rule at a meaningful group change. Add row rules only when a reader loses their place. Check whether the decisive field and action remain visible with decorative rules hidden.
+Use the [desktop spacing benchmark](layout.md) outside the working artifact. At 1440 px, try a 120–144 px inset above the opening, 136–160 px section padding, and 18–22 px of padding above and below each selectable agenda entry. Keep the prompt close to its topic and leave a larger interval before the next task. Introduce a break where the visitor changes tasks. Start with aligned columns and a single rule at a meaningful group change. Add row rules only when a reader loses their place. Check whether the decisive field and action remain visible with decorative rules hidden.
