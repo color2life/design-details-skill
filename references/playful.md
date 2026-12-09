@@ -23,3 +23,7 @@ For a lunchbox configurator, show a filled tray. Tapping a named side swaps food
 ## Mobile and visual review
 
 At 390 px, try 20 px gutters and a 34–42 px heading. Stack controls immediately below the stage. Give taps about 44 px of space and offer a button wherever dragging performs an action. Check the default and changed states by touch and keyboard with reduced motion enabled. Cover the headline and ask what the object lets someone do. Inspect overlaps at narrow widths, selected states in grayscale, and focus rings around irregular shapes. Keep the outcome visible when a bounce or transition is removed.
+
+### Apply the shared desktop benchmark
+
+Use the [desktop spacing benchmark](layout.md) to give one playful action a clear stage. Keep its control beside the object it changes and open a generous interval before showing the outcome. Reserve a bright colour, animated gesture or expressive silhouette for that relationship. Remove loose stickers and incidental panels if they compete with it. Check that the action and result are recognizable in a still frame.
