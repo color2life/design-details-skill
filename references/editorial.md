@@ -25,3 +25,7 @@ For a furniture catalogue, lead with the chair in profile, then show its joint c
 Read only the headline, plates, captions and final action. Can you follow the argument? Then read the prose alone for continuity. At 360px, check the first meaningful crop, caption attachment and order of evidence. Inspect the longest headline and a two-line credit at normal zoom.
 
 For a human-work brief, sequence the photographs as a story. Open on the people or gesture that sets up the reader’s question; use a closer view when the next section explains a decision. Keep a caption tight to its photograph, then leave a visibly larger interval before the next argument. Check the entire desktop spread at reduced scale for two equally loud openings in a row.
+
+### Edit a sequence into a spread
+
+Carry one question through an opening photograph, a short passage and a documented answer. Set the active question as a line of display text within the reading sequence. Where the brief calls for interaction, compose its controls as a quiet inline choice. Place the second photograph where it resolves the first one. Keep captions factual and adjacent to the image; omit repeated navigation labels and card frames. At thumbnail size, check for a deliberate change of scale between the opening image, reading passage and closing spread.
