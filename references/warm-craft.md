@@ -22,3 +22,7 @@ For a bookbindery, show the needle passing through a folded section, then the sa
 ## Visual review
 
 At desktop and phone widths, trace the same distinguishing feature through both photographs. Read the caption aloud while looking at its crop. Check that the named detail is visible, the finished object fits the frame and the visitor can find the action and its conditions without reading the whole process story.
+
+### Apply the shared desktop benchmark
+
+Use the [desktop spacing benchmark](layout.md) around changes of process. Give the opening gesture generous clearance above it and let the finished piece stand apart as a second scene. Keep the material detail, its identifying caption and any purchase conditions together. Let the photograph meet the page on its natural edge. At thumbnail size check that the making and the result are the two memorable moments.
