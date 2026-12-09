@@ -2,7 +2,7 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.15.1"
+  version: "1.16.0"
 ---
 
 # Design Details
@@ -43,6 +43,12 @@ For any built-in art direction, proceed with bundled guidance when MCP is unavai
 ## Decision hierarchy
 
 The brief, truthful content, usability and accessibility are non-negotiable. Within those constraints, prioritize page-wide cohesion and suitability before novelty. Originality belongs to the central concept, not every section. A familiar composition executed with exceptional craft is valid. Never reject a suitable reference merely because it is familiar.
+
+## Push an established direction
+
+For an edgier iteration, identify one expressive move the subject earns. Write the exact product state, physical gesture, comparison or narrative cut that it brings into focus. Sketch three genuinely different crops, scales or reading orders and choose the strongest at actual desktop size. Let its consequence shape a later section. For example, a selected agenda entry can become the visible decision, a photograph can cut from a working hand to its result, or a single index entry can expand in place. Derive the move from the current brief.
+
+Keep the approved spacing between scenes. Strip ornaments added solely to signal style. Compare before and after in grayscale, checking the opening and a middle section. If the structure reads identically and only the accent or typeface changed, revise the weaker section. Protect readability, recognizable controls and the direction’s own imagery treatment.
 
 ## Bold is not big
 
