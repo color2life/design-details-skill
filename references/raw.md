@@ -11,7 +11,7 @@ Put the thing a visitor can use in the opening. A programme already tells you wh
 
 ## Set the page at working size
 
-On a wide index, try 32–48 px outer margins, 20–32 px between columns and 12–20 px above and below an entry. Set the identifying title around 52–88 px in a plain system face. A 16–18 px description and a 14–16 px mono identifier can share a baseline. Use tabular numerals where people compare figures. Keep hard edges and flat ink. Give strong rules to group changes and fine rules to individual entries. Reserve a loud colour for the action or one meaningful status and write the status out.
+On a wide index, try 32–48 px outer margins, 20–32 px between columns and 12–20 px above and below an entry. Set the identifying title around 52–88 px in a plain system face. A 16–18 px description and a 14–16 px mono identifier can share a baseline. Use tabular numerals where people compare figures. Keep hard edges and flat ink. Use a strong rule at a meaningful group change when alignment alone leaves the boundary unclear. Reserve a loud colour for the action or one meaningful status and write the status out.
 
 Keep supplied photographs in their original proportions when the edges carry evidence. A faded flyer may keep its paper margin. Transcribe its time, location and booking action as live text. At phone width start with a 16 px gutter and a 34–48 px title. Collapse columns as soon as labels collide. Keep each action directly after its conditions in reading and keyboard order.
 
@@ -22,3 +22,7 @@ For a screening programme, align showtimes down the left and put runtime and tic
 ## Visual review
 
 Read the first three entries at normal zoom. Can you compare their decisive fields without tracing across unrelated text? Try the longest title at 320 px and double the text size. Tab through the actions and check that focus stays visible against every ink block. Cover the images and verify that the artifact still supports the decision.
+
+### Apply the shared desktop benchmark
+
+Use the [desktop spacing benchmark](layout.md) outside the working artifact. Give a programme or index generous space to begin; keep comparable entries close enough to scan. Introduce a break where the visitor changes tasks. Start with aligned columns and a single rule at a meaningful group change. Add row rules only when a reader loses their place. Check whether the decisive field and action remain visible with decorative rules hidden.
