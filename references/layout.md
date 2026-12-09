@@ -59,3 +59,7 @@ Neighbouring sections never share a column split. "Heading left, text right" app
 
 1. **Squint:** `node scripts/check-page.mjs <page> --squint <folder>` saves every screen blurred and grey. Look at each: one shape stands out, the second is clearly second, groups are separate, empty areas look chosen. If two things tie, or the screen is an even grey, fix size, weight or space (not colour).
 2. **Space:** start at the left edge and at each section's top and bottom: do they land on your measures? Fix the odd ones.
+
+## Compare whole-page compositions
+
+When the designer asks for multiple art directions, keep the brief and image pool consistent. Sketch each page as four monochrome section silhouettes. Let the primary subject determine where the eye enters: an interaction can sit beneath a compact introduction, a photograph can span the canvas, or a typographic opening can hand off to evidence lower down. Vary the reading order and the relationship between adjacent sections where the story supports it. Compare full-page renders in one row. If the same column split recurs at the same point in every version, recompose the weakest sequence while preserving its spacing and legibility.
