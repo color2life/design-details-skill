@@ -55,6 +55,14 @@ Every number, mark and position drawn must be true: if three were flagged, three
 
 Neighbouring sections never share a column split. "Heading left, text right" appears once at most. Product rows sit on the page's ground with thin rules, not in a shadowed card.
 
+## Direct the first read
+
+Before styling each section, name the specific thing the visitor should recognize and the next detail that explains it. Use the brief’s actual decision, gesture or output. Generic labels such as “headline” and “product UI” give too little guidance.
+
+Match prominence to meaning. In a product-led opening, make the useful interaction readable at normal zoom. In a comparison or handoff, let the change or decision carry more weight than its category label. In a photo-led story, follow the opening gesture with its object or consequence. Give supporting controls and metadata a common quieter edge.
+
+Inspect the full desktop render at thumbnail size, then inspect each section at reading size. Record what actually catches the eye first and whether the meaningful text or gesture can be identified. If a generic heading, accent block or empty panel wins, first reduce the competitor, adjust the crop or regroup the elements. Increase the focal element’s scale only when it improves understanding. Preserve generous space and working controls. Render again before judging the revision.
+
 ## Squint
 
 1. **Squint:** `node scripts/check-page.mjs <page> --squint <folder>` saves every screen blurred and grey. Look at each: one shape stands out, the second is clearly second, groups are separate, empty areas look chosen. If two things tie, or the screen is an even grey, fix size, weight or space (not colour).
