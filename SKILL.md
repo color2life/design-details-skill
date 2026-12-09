@@ -2,7 +2,7 @@
 name: design-details
 description: Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.
 metadata:
-  version: "1.15.0"
+  version: "1.15.1"
 ---
 
 # Design Details
@@ -32,7 +32,7 @@ A clever concept on an unfinished page loses to a plain template that looks like
 
 ## Clean SaaS mode (safe ambition)
 
-For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Its default art direction is [Modern SaaS](references/modern-saas.md). The recipe sets the section jobs. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
+For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Offer [Modern SaaS](references/modern-saas.md) alongside brief-relevant alternatives from the flavour menu. If the designer delegates, use Modern SaaS for a clean software brief. If they already chose, proceed. Use the recipe to check required content coverage. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
 
 An explicit “Modern SaaS” request selects this built-in direction. With no ambition specified, use Clean SaaS. With explicitly distinctive or extreme ambition, keep that ambition’s planning and review steps and use Modern SaaS as the selected flavour. Skip the flavour menu and draw once a direction is selected. Honour the requested number and scope of outputs: one complete page by default in Clean SaaS, multiple complete pages when requested, or studies only when requested. Retain fact checks, accessibility, the checker, blind reads and designer review.
 
@@ -65,7 +65,7 @@ Ask once, in one message, at most five questions, each with a suggested answer s
 
 - **Who and what:** audience, offer, the one action a visitor should take.
 - **Material:** what is real (photos, product, logo, copy), what can use free-licensed stand-ins, and what does not exist yet. If the business has a product but no screens were supplied, ask how to show it: real screens (send them or a working link), polished sample screens built for the page (suggested), or photos. Never offer sketches.
-- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer says "you choose", the script draws it, not you.
+- **Flavour:** the page's look, chosen by the designer from a short menu with real examples. Follow [flavours](references/flavours.md): offer three flavours that could suit the brief and one wild card, each shown with two or three real websites from the MCP, and ask which one, or a mix of two. Never pick the category's default look on your own; when the designer delegates, use Modern SaaS for clean software briefs and the flavour draw for other briefs.
 - **Ambition:** *safe* (familiar, quiet), *distinctive* (one memorable move per screen; the default) or *extreme* (gallery-level: compositions a typical site would never try, of any kind above).
 - **Scope:** which sections, and whether to see directions first (default: yes).
 
@@ -189,7 +189,7 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 
 ## Step 6 — Check, then show
 
-1. Render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
+1. Render at 1440 and 390 wide. Inspect a full-page view first for cohesion, visual rhythm, competing focal points and disconnected sections. Compare both renders with the selected direction. Name the first visible product decision and the later section that shows its consequence. If either is lost, revise the composition or mobile crop, render again and record the before/after difference. Fix page-level problems before polishing individual sections. Look at the screenshots. Then **squint** ([layout](references/layout.md)): one focus on every screen, every space on the measures.
 2. Run the page checker from this skill's folder: `node scripts/check-page.mjs <page file or URL> --kind <type|image|product|object|structure|quiet> --headline "<the supplied headline>"` (leave `--headline` out when none was supplied; add `--squint <folder>` for the blurred screens). Fix every **fail** and every **warn** you can; a warn stays only when fixing it would break the idea, with that reason. It checks what a script can see (labels above headings, accent words, the type and text budgets, the supplied headline, uneven spacing, flat type, strong bands, heading edges, page word count, contrast (over pictures too), overflow, side-by-side filled buttons, script errors); it does not judge design.
 3. **Fact check.** Go down the fact sheet line by line against the rendered page, at both widths: the same value, the same state, the same person. Each line is *same*, *cut* (listed for the designer) or *wrong* (fix it). Look at pictures and drawn states too, not only the words. Use every control once: it works, or it goes. Apply the media validation checklist in [imagery and media](references/imagery.md); record asset provenance and page weight.
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.
