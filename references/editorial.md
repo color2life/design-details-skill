@@ -33,3 +33,7 @@ Carry one question through an opening photograph, a short passage and a document
 ## Compose a full page
 
 Choose an opening from a captioned photograph, a reported lead with a facing image, or a documentary record with a short introduction. Follow the person or question established there into the evidence. Vary the middle: pair a scene with an annotated record, or let a short text passage bridge two images. Preserve the whitespace relationships the designer approved; measure the actual column, caption gap and scene interval from the reference at the review width. Apply those relationships to the new reading sequence. Close with a service colophon or a reader invitation. Fit the client's remaining material into the narrative, with product controls, offer and commercial terms still usable.
+
+## Edit for negative space
+
+Read the masthead, opening and next section in one pass. Remove introductory labels that merely announce the headline, captions that repeat the adjacent record, and bridge paragraphs that retell the premise. Keep labels that identify an owner, explain a control or qualify a claim. Let one headline and a deliberate image crop carry the opening. Use whitespace between scenes and place dates where the reader needs them. Judge the result at desktop reading size before adding another typographic accent.
