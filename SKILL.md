@@ -17,9 +17,9 @@ A clean, correct, forgettable page is a failure, not a safe result. So is a page
 
 ## Turn the supplied content into a UI
 
-Start with the supplied message, audience, assets, facts, actions and section order. Treat these as the brief. When material essential to a requested section is missing, ask the designer or use an explicitly approved placeholder. Use the core skill for visual judgment and the selected direction for its expression. Treat product decisions, sample screens and narrative sequences in the guides as options when the supplied material supports them.
+Start with the supplied message, audience, assets, facts, actions and section order. Treat these as the brief. Treat a short section request as permission to exercise UI judgment. Choose content grouping, scale, imagery and useful actions for every requested section, including testimonials and footers. For a prototype, fill ordinary gaps with realistic sample material before composing the layout. One visible prototype note should identify any illustrative brands, people, quotations and results. Carry this rule through direction-specific recipes. Honour explicit requests for supplied copy only or for placeholders. For production, use verified evidence and confirmed destinations; ask about an essential missing fact. Use the core skill for visual judgment and the selected direction for its expression. Treat product decisions, sample screens and narrative sequences in the guides as options when the supplied material supports them.
 
-Before markup, choose a composition for each section based on the relative importance and depth of its actual content. For example, three supplied customer stories may suit one generous feature with two linked previews, or three equally weighted entries. Preserve access to every required story. Choose the treatment by looking at the photographs, copy, available space and adjacent sections. Avoid inventing proof or turning a previous page's table, graph or hero grid into a requirement. For comparisons, work from the same content inventory independently.
+Before markup, choose a composition for each section based on the relative importance and depth of its actual content. For example, three supplied customer stories may suit one generous feature with two linked previews, or three equally weighted entries. Preserve access to every required story. Choose the treatment by looking at the photographs, copy, available space and adjacent sections. Keep genuine proof distinguishable from illustrative material. Avoid turning a previous page's table, graph or hero grid into a requirement. For comparisons, work from the same content inventory independently.
 
 When the designer agrees to a reusable rule change and asks to apply it, save it in the relevant guide first. Read back that revision and run the agreed brief from it. Record the revision and distinguish the guide's rules from the composition choices made in the run.
 
@@ -99,7 +99,7 @@ Ask once, in one message, at most five questions, each with a suggested answer s
 
 Before going on, copy the supplied facts into a **fact sheet**, one per line, word for word: the headline, names, prices, dates, times, quantities, states (in or out, open or closed, done or failed), the main example and who did what in it. Every later step is checked against it.
 
-Show the flavour menu in the same message as the questions. If something else is skipped, state the assumption in one line and continue. Do not start step 3 without a flavour. Never invent facts, numbers, customers, testimonials, awards or contact details.
+Show the flavour menu in the same message as the questions. If something else is skipped, state the assumption in one line and continue. Do not start step 3 without a flavour. Use verified facts for live claims. Keep fictional prototype evidence identifiable under the core sample-content rule.
 
 ## Step 2 — Establish direction and retrieve compatible references
 
@@ -212,7 +212,7 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
   - *Whole page:* about 450 visible words (nav, footer and legal lines not counted). Shorten sentences first; never drop a supplied record, list or set of figures to reach it. One quote per section. List every cut for the designer.
 - **Type floor (hard):** body text at least 17px in near-black (or near-white on dark), at a normal weight. Small grey text is for captions only. Headings have real weight; avoid light and thin weights for anything a visitor must read.
 - **Type budget (hard):** one family for almost everything; a second only for one clear role; never more than two. Five roles (display, heading, lead, body, detail), each with one size, so at most five sizes per screen; details may be 13 to 15px. An explanation beside type of 48px or more is lead size (20px or more). The largest size is set by the idea: only a type-led page uses poster type. On every other kind the headline stays smaller than the main object and under about 8% of the screen's width (115px at 1440).
-- Real, specific copy: short and confident. Real or credited stand-in material; honest placeholders only where nothing exists.
+- Real, specific copy: short and confident. Use the completed content for the visual review. Apply the core sample-content rule when a prototype lacks material.
 - The brief wins over the reference; the reference wins over habit.
 
 ## Step 6 — Check, then show
@@ -223,6 +223,8 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.
    Go through the [review](references/review.md): the boldest move, layout, craft and tells.
 5. **Designer rounds.** Run the [designer review](references/designer-review.md), ideally by a fresh helper with no memory of the build: a verdict for every section (approved, half done, weak, basic), one problem and one move for each section that is not approved, then the whole page (neighbours, rhythm, tells, small text, overlaps). Fix, re-render, review again. Protect approved sections. At most three rounds. After the last fix, a fresh helper looks at the changed screens and the fact sheet once more; if none can, say "last fixes not independently reviewed".
+Review the lowest-priority sections at reading size too. For a footer, follow its links and check whether the grouping serves a visitor arriving at the end of the page. For a testimonial, check that the quotation, attribution and portrait read together. Choose each layout to suit its content; column counts and card arrangements are design decisions.
+
 6. Give each rendered page its own **ship**, **fix** or **rebuild** verdict. For a batch, run steps 1–5 on every variant before assembling the comparison. Inspect each page at reading size and as a whole. Point to the intended focal point, the spacing that groups it with its evidence, and the later section that develops it. Compare with the approved direction example when available. If a change of palette and type would make two directions interchangeable, revisit the composition and render again. Report any missing visual review against the individual page.
 
 Show the designer the screenshots beside the references, and the round records with before and after frames: the move each section kept and from where, what was checked and not checked, and the placeholders. **Stop and wait for their approval.** Their "no" is a real answer.
