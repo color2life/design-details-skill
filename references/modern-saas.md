@@ -1,10 +1,10 @@
 # Modern SaaS
 
-Use this built-in art direction for a software marketing page. Start with the buyer’s work. Pick one decision they have to make, the product record they use and the change they should see. Write that sentence in the design notes before choosing a colour or a hero layout. Derive it from the new brief on every run.
+Use this built-in art direction for a software marketing page. Start with the supplied page content. Select the evidence that best communicates its message: a person, photograph, customer account, product interaction or result. Decide its placement, scale and relationship to the headline before choosing a hero grid. When a software decision leads, show the relevant record and its consequence.
 
 ## Art-direct the opening
 
-Choose a lead that fits the work. Carry the same example into a later section where a different person acts or a new result becomes visible.
+Choose a lead that fits the material. Use the options below when product evidence leads. When the supplied human scene or customer account leads, give it sufficient space and introduce supporting product detail where the brief calls for it.
 
 | If the buyer needs to see… | Compose the opening around… | Follow through below the fold |
 |---|---|---|
