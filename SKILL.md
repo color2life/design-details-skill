@@ -15,6 +15,12 @@ The goal is a page good enough to be featured in a design gallery, not a clean t
 
 A clean, correct, forgettable page is a failure, not a safe result. So is a page where everything is loud. The target is **one bold idea on a calm page**: the idea is remembered because nothing around it competes. [Layout and spacing](references/layout.md) is how; read it before step 3.
 
+## Apply one design standard to every direction
+
+Use the core skill to establish spacing, hierarchy, continuity and a distinctive focal point for every page. Use the chosen creative direction to express those decisions through composition, typography, colour, surfaces and imagery.
+
+Before laying out each page, identify what the visitor should notice first and why it matters in this brief. Choose a later section where that same detail gains meaning, changes state or guides an action. A figure, gesture, image, object or interaction can carry the idea. Set the spacing around each group according to what belongs together.
+
 ## Polish first, then the idea
 
 A clever concept on an unfinished page loses to a plain template that looks like a real, trusted product. The distinctive move sits **inside** a well-made page; it never replaces one. Every page meets this baseline before any bold move counts:
@@ -209,7 +215,7 @@ Build the chosen direction in the project's stack. Read [craft](references/craft
 4. **Blind read**, opening and page ([blind read](references/blind-read.md)). Act on every gate, then read again; two opening reads and two page reads at most, then the designer decides.
    Go through the [review](references/review.md): the boldest move, layout, craft and tells.
 5. **Designer rounds.** Run the [designer review](references/designer-review.md), ideally by a fresh helper with no memory of the build: a verdict for every section (approved, half done, weak, basic), one problem and one move for each section that is not approved, then the whole page (neighbours, rhythm, tells, small text, overlaps). Fix, re-render, review again. Protect approved sections. At most three rounds. After the last fix, a fresh helper looks at the changed screens and the fact sheet once more; if none can, say "last fixes not independently reviewed".
-6. Finish with one verdict: **ship**, **fix** or **rebuild**.
+6. Give each rendered page its own **ship**, **fix** or **rebuild** verdict. For a batch, run steps 1–5 on every variant before assembling the comparison. Inspect each page at reading size and as a whole. Point to the intended focal point, the spacing that groups it with its evidence, and the later section that develops it. Compare with the approved direction example when available. If a change of palette and type would make two directions interchangeable, revisit the composition and render again. Report any missing visual review against the individual page.
 
 Show the designer the screenshots beside the references, and the round records with before and after frames: the move each section kept and from where, what was checked and not checked, and the placeholders. **Stop and wait for their approval.** Their "no" is a real answer.
 
