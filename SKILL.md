@@ -40,6 +40,10 @@ An explicit “Modern SaaS” request selects this built-in direction. With no a
 
 For any built-in art direction, proceed with bundled guidance when MCP is unavailable. When the user specifies skill-only, skip reference searches, external reference IDs and reference-comparison deliverables throughout. Apply any explicitly requested MCP requirement before falling back.
 
+## Run a selected direction before building
+
+For every page, open the selected direction guide before writing markup. For Modern SaaS use [Modern SaaS](references/modern-saas.md); for Editorial use [Editorial](references/editorial.md). Record the guide revision, the opening composition, the evidence that carries into the middle and the closing action. When comparing directions, run each independently against one content inventory and one fact sheet. Deliver a continuous page for each, including all supplied sections, interactions, pricing and footer. Keep study controls outside the page. After review, translate explicit reusable feedback into the relevant direction guide and test it on the affected page. Keep client-specific feedback with the project.
+
 ## Decision hierarchy
 
 The brief, truthful content, usability and accessibility are non-negotiable. Within those constraints, prioritize page-wide cohesion and suitability before novelty. Originality belongs to the central concept, not every section. A familiar composition executed with exceptional craft is valid. Never reject a suitable reference merely because it is familiar.
