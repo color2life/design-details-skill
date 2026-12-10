@@ -33,3 +33,7 @@ For desktop SaaS studies, stage photographs and screen imagery on a single quiet
 ## Compose a full page
 
 Choose the lead by the visitor's first decision. Lead with a live workspace when they need an overview, a focused lookup when they know their question, or an activity stream when timing explains the value. Pick a different level of detail for the next product moment: open an owned task, follow a handoff or show the result of an action. Keep status, owner and due date close. Let the same record update wherever it recurs. After the working example, explain other roles, compatibility and commercial terms. Close with a direct product invitation and usable navigation. Calibrate whitespace to the approved page's grouping and scene rhythm while preserving the product's information density.
+
+## Place headings by function
+
+Choose the vertical and horizontal anchor of each major heading alongside the record or image it introduces. Try a low opening headline against a high workspace, a baseline shared with a task row, or an offset heading above an active control. Keep the reading order clear and retain a common grid edge between scenes. Remove repeated eyebrows before introducing new alignment. Inspect the page at thumbnail scale for accidental repetition.
