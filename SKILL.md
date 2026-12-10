@@ -40,6 +40,16 @@ An explicit “Modern SaaS” request selects this built-in direction. With no a
 
 For any built-in art direction, proceed with bundled guidance when MCP is unavailable. When the user specifies skill-only, skip reference searches, external reference IDs and reference-comparison deliverables throughout. Apply any explicitly requested MCP requirement before falling back.
 
+## Run a selected direction before building
+
+For every page, open the selected direction guide before writing markup. For Modern SaaS use [Modern SaaS](references/modern-saas.md); for Editorial use [Editorial](references/editorial.md). Record the guide revision, the opening composition, the evidence that carries into the middle and the closing action. When comparing directions, run each independently against one content inventory and one fact sheet. Deliver a continuous page for each, including all supplied sections, interactions, pricing and footer. Keep study controls outside the page. After review, translate explicit reusable feedback into the relevant direction guide and test it on the affected page. Keep client-specific feedback with the project.
+
+For Swiss Modernist, Industrial Utility, Warm Craft, Quiet Luxury, Tactile 3D, Playful Graphic and Neo-Brutalist, read [seven creative directions](references/creative-directions.md) before composing. Default to distinctive ambition unless the brief requests safe or extreme. Make one consequential composition choice anchored in the material, with restraint elsewhere. Treat approved pages as locked comparison baselines until the designer requests changes to them.
+
+## Default to minimal copy
+
+Give each visible label a job. Start with the primary message, useful evidence and the next action. Omit a preheading, badge, caption or explanatory line when adjacent content already communicates it. Keep prices, ownership, accessibility labels and necessary context. Use spacing and composition to establish hierarchy. When an image-led opening is selected, place text in the image's quiet area and tune a localized gradient to keep the text readable and the subject clear. Choose the treatment for the brief.
+
 ## Decision hierarchy
 
 The brief, truthful content, usability and accessibility are non-negotiable. Within those constraints, prioritize page-wide cohesion and suitability before novelty. Originality belongs to the central concept, not every section. A familiar composition executed with exceptional craft is valid. Never reject a suitable reference merely because it is familiar.
